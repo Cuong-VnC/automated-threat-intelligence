@@ -1,0 +1,5001 @@
+{
+  "corpus": "37cc9736c4ecdeedc28a1df146c5834123b7043c6122adf289de3fc84fa717e9",
+  "created": "2026-12-19T12:23:50.267066+00:00",
+  "stats": {
+    "TP": 46,
+    "FP": 1,
+    "TN": 74,
+    "FN": 29,
+    "n": 150,
+    "precision": 0.9787234042553191,
+    "recall": 0.6133333333333333,
+    "f1": 0.7540983606557377,
+    "unknown": 49
+  },
+  "summary": {
+    "checked": 150,
+    "bad": 0,
+    "ui": 7025,
+    "flags": 1066,
+    "files": 42,
+    "labels": 12
+  },
+  "threshold": 50,
+  "providers": {
+    "VirusTotal": {
+      "total": 150,
+      "attempts": 152,
+      "reports": 131,
+      "no_match": 19,
+      "errors": 0,
+      "stale": 30,
+      "checks": 2138,
+      "median_ms": 797.0
+    },
+    "AbuseIPDB": {
+      "total": 30,
+      "attempts": 30,
+      "reports": 30,
+      "no_match": 0,
+      "errors": 0,
+      "stale": 4,
+      "checks": 300,
+      "median_ms": 672.0
+    },
+    "ThreatFox": {
+      "total": 120,
+      "attempts": 122,
+      "reports": 0,
+      "no_match": 120,
+      "errors": 0,
+      "stale": 0,
+      "checks": 240,
+      "median_ms": 765.0
+    }
+  },
+  "calls": 304,
+  "http": {
+    "200": 285,
+    "404": 19
+  },
+  "batches": [
+    {
+      "id": "739341",
+      "kind": "sha256",
+      "created": "2026-12-19T10:49:04.607763+00:00",
+      "finished": "2026-12-19T10:56:29.123565+00:00",
+      "status": "complete",
+      "size": 30,
+      "recheck": false
+    },
+    {
+      "id": "273d7c",
+      "kind": "md5",
+      "created": "2026-12-19T10:56:29.146393+00:00",
+      "finished": "2026-12-19T11:04:06.605212+00:00",
+      "status": "complete",
+      "size": 30,
+      "recheck": false
+    },
+    {
+      "id": "be3a05",
+      "kind": "domain",
+      "created": "2026-12-19T11:04:06.630814+00:00",
+      "finished": "2026-12-19T11:11:45.592364+00:00",
+      "status": "complete",
+      "size": 30,
+      "recheck": false
+    },
+    {
+      "id": "759b3f",
+      "kind": "url",
+      "created": "2026-12-19T11:11:45.608147+00:00",
+      "finished": "2026-12-19T11:19:23.402360+00:00",
+      "status": "complete",
+      "size": 30,
+      "recheck": false
+    },
+    {
+      "id": "11a1aa",
+      "kind": "ipv4",
+      "created": "2026-12-19T11:19:23.429657+00:00",
+      "finished": "2026-12-19T11:26:57.697689+00:00",
+      "status": "complete",
+      "size": 30,
+      "recheck": false
+    },
+    {
+      "id": "649630",
+      "kind": "sha256",
+      "created": "2026-12-19T11:55:54.175153+00:00",
+      "finished": "2026-12-19T11:55:56.247648+00:00",
+      "status": "complete",
+      "size": 1,
+      "recheck": true
+    },
+    {
+      "id": "b0ce3e",
+      "kind": "md5",
+      "created": "2026-12-19T11:55:56.264297+00:00",
+      "finished": "2026-12-19T11:56:11.563808+00:00",
+      "status": "complete",
+      "size": 1,
+      "recheck": true
+    }
+  ],
+  "by_kind": {
+    "ipv4": {
+      "TP": 7,
+      "FP": 1,
+      "TN": 14,
+      "FN": 8,
+      "n": 30,
+      "precision": 0.875,
+      "recall": 0.4666666666666667,
+      "f1": 0.6086956521739131,
+      "unknown": 1
+    },
+    "domain": {
+      "TP": 15,
+      "FP": 0,
+      "TN": 15,
+      "FN": 0,
+      "n": 30,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "unknown": 0
+    },
+    "url": {
+      "TP": 12,
+      "FP": 0,
+      "TN": 15,
+      "FN": 3,
+      "n": 30,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8888888888888888,
+      "unknown": 3
+    },
+    "md5": {
+      "TP": 7,
+      "FP": 0,
+      "TN": 15,
+      "FN": 8,
+      "n": 30,
+      "precision": 1.0,
+      "recall": 0.4666666666666667,
+      "f1": 0.6363636363636364,
+      "unknown": 22
+    },
+    "sha256": {
+      "TP": 5,
+      "FP": 0,
+      "TN": 15,
+      "FN": 10,
+      "n": 30,
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5,
+      "unknown": 23
+    }
+  },
+  "rechecks": [
+    {
+      "id": "D085",
+      "batch": "739341",
+      "diff": [
+        "VirusTotal-labels"
+      ]
+    },
+    {
+      "id": "D035",
+      "batch": "273d7c",
+      "diff": [
+        "VirusTotal-labels"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "D001",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "236b7a0baa34a9e1318ee72037e6777b41bf2451217d7d5f87061dc8dee83eff",
+      "score": 30,
+      "priority": "medium",
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 30,
+          "stale": false
+        }
+      },
+      "ui": 33,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D002",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "80b1a57d0e78fe6994da59c445a59c39a61160685904e3642cc5aa37b3d83bd4",
+      "score": 95,
+      "priority": "critical",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 45,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 50,
+          "stale": false
+        }
+      },
+      "ui": 63,
+      "flags": 10,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D003",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "b5059fd85043fc40b93c68288c94d8fe1a2805e2fc89f3ff078ad1e9bd5f07ce",
+      "score": 50,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 20,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 30,
+          "stale": false
+        }
+      },
+      "ui": 39,
+      "flags": 2,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D004",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "4e3bb5a70b83bdf8955f9fea7310ae4ed442a5e51ac81f5349b7c28b48a12f50",
+      "score": 100,
+      "priority": "critical",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 50,
+          "stale": false
+        }
+      },
+      "ui": 78,
+      "flags": 15,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D005",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "aacc843307bbc38a7f6f912b513283548168559b77f78e48c8b26aa59f6e298d",
+      "score": 10,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 10,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 0,
+          "stale": false
+        }
+      },
+      "ui": 36,
+      "flags": 1,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D006",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "6b2aa74093c72adb3dd50c26116a778474b0d512382bc5503b765f1b5ddfdb17",
+      "score": 30,
+      "priority": "medium",
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 20,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 10,
+          "stale": false
+        }
+      },
+      "ui": 45,
+      "flags": 4,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D007",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "efb01cd0dbdd703f521bf1ff0c655b5f55a179c3d37c378bc723c008b3f139df",
+      "score": 10,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 10,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 0,
+          "stale": false
+        }
+      },
+      "ui": 37,
+      "flags": 2,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D008",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "f75e4e8d42aa436705c1414a7fd2830ac1b47cbad6837bcc09f4aa65fcf94fd1",
+      "score": 95,
+      "priority": "critical",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 45,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 50,
+          "stale": false
+        }
+      },
+      "ui": 51,
+      "flags": 6,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D009",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "99dbf25a491b1d370adbf083d192493a9bfd7761b99804a125a1868f57150bae",
+      "score": 45,
+      "priority": "medium",
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 45,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": null,
+          "stale": true
+        }
+      },
+      "ui": 54,
+      "flags": 7,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D010",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "9158d685e4203845fea35e7733638a238da4a1d297e61767aeccf9f7994526df",
+      "score": 100,
+      "priority": "critical",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 50,
+          "stale": false
+        }
+      },
+      "ui": 81,
+      "flags": 16,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D011",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "a9b598712571d78037d63be281273742542ca95f2a6673accaf6b75324b13bac",
+      "score": 20,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 20,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": null,
+          "stale": true
+        }
+      },
+      "ui": 48,
+      "flags": 5,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D012",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "08aa152a0c045cb149420b0372bcb0080cfa5bd4c96fde506be83d23e40feed7",
+      "score": 20,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 20,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": null,
+          "stale": true
+        }
+      },
+      "ui": 42,
+      "flags": 3,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D013",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "8d746fbbb138ce3a2554d585892654b2d219df88c7b0922301f0ee41ad31e042",
+      "score": 95,
+      "priority": "critical",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 45,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 50,
+          "stale": false
+        }
+      },
+      "ui": 51,
+      "flags": 6,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D014",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "e28816fe3e2c950f550a2e10f1024e85dc2ff8aa90df1beab7b6a42f8ab07fb7",
+      "score": 95,
+      "priority": "critical",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 45,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 50,
+          "stale": false
+        }
+      },
+      "ui": 75,
+      "flags": 14,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D015",
+      "label": 1,
+      "source": "Blocklist.de",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "74b512c886abd27e0fad4b26badac141bcb31dfb545abcdb62055b61a3139172",
+      "score": 30,
+      "priority": "medium",
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 20,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 10,
+          "stale": false
+        }
+      },
+      "ui": 42,
+      "flags": 3,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D031",
+      "label": 0,
+      "source": "PyPI/packaging/22.0",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "0b992ece37152821e9540e137c1880a8b4c3fa4baaa68c64ccfbe6ba80d245cd",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D032",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "650decb22e1896edcf42260ef98a8daa5989513cb005b45abaacfaa89425a1e2",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 87,
+      "flags": 21,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D033",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "3484f5d33d90e077caf1f08842dd4f2d02e2765b25e78ec43e9363b6905e0dfb",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 0,
+          "stale": false
+        }
+      },
+      "ui": 31,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D034",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "4296eea12cbb9bfd571e0cebc9e9af1e3a7ac86f25d4b64c85e240ef12736b7c",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 159,
+      "flags": 43,
+      "file_type": true,
+      "threat_label": true,
+      "diff": []
+    },
+    {
+      "id": "D035",
+      "label": 1,
+      "source": "Bitdefender/2026_12-nemesiis-iocs.csv",
+      "kind": "md5",
+      "batch": "b0ce3e",
+      "fingerprint": "f4810204efc92787d4c4509b234bb93ce9c33121bf8cc49b93477d70ce679575",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 159,
+      "flags": 43,
+      "file_type": true,
+      "threat_label": true,
+      "diff": []
+    },
+    {
+      "id": "D036",
+      "label": 0,
+      "source": "PyPI/idna/3.16",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "86ebe59f35a13237d0f731f9ba523ddd20ac5456654587f3284364407284c95a",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D037",
+      "label": 0,
+      "source": "PyPI/urllib3/2.2.2",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "04104e50a7b2fb2a162c1f8f83a7c4b89f4eef7d83d8e4c75e6453ac56908023",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D038",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "98e5356d767dc731671b6cd1b1e6b0671aceb241f49537764a443465c2594783",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 72,
+      "flags": 16,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D039",
+      "label": 1,
+      "source": "Bitdefender/2026_12-nemesiis-iocs.csv",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "fd8d7685420751d14994f370e73c219e509a006e9255192b5c1a8f6778f9aed4",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 156,
+      "flags": 42,
+      "file_type": true,
+      "threat_label": true,
+      "diff": []
+    },
+    {
+      "id": "D040",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "16f7ded8aebc21266c35ca0c36bc88b037a55c14e55ccb12e5604f96289fe4f4",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 0,
+          "stale": false
+        }
+      },
+      "ui": 30,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D041",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "054e9bcb88b978b36a0d29f489f5b84500f965290e9e94f5c1c728e22491a867",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 78,
+      "flags": 19,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D042",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "ea04ebc07359c6f06fca8ac754cb08208ee8b3362d651afa37b10ddaa52ff21a",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D043",
+      "label": 0,
+      "source": "PyPI/pip/26.1",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "d2a66d4b7b400f12be7dca47b96ab83e862b556e945197d350c1324be7d3b5ce",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D044",
+      "label": 0,
+      "source": "PyPI/urllib3/2.6.3",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "af433aa3a51c726cb5a5ad7f1647ba3167fcc2fdc03428f5bfba66a2c1de6042",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D045",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "6eaa98c253bff350d720d9140c09fcef65bb1216333ebcc427467d7b727ab6cf",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 69,
+      "flags": 15,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D046",
+      "label": 0,
+      "source": "PyPI/urllib3/1.26.18",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "d245b91220569b1c76ceb44a09cb00bcd67cd3b7ec5d724f5a35730a4681fc7c",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D047",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "d3f541885b872c60a64d293acd5cdf90c65c82867cc2de84b9227a1eee32b2d4",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 68,
+      "flags": 15,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D048",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "d9a780564ef1c93a98e5c60eb99fe8b9bcb44caaa441ddeb7cde21ca289504dc",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 69,
+      "flags": 15,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D049",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "6fd3b250d7b6f59cd32b78d8aff8c2c83abeb8203778e04877f8bfb5ac6306ad",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 186,
+      "flags": 52,
+      "file_type": true,
+      "threat_label": true,
+      "diff": []
+    },
+    {
+      "id": "D050",
+      "label": 0,
+      "source": "PyPI/certifi/2022.5.18.1",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "a29313b8a978da924715b42be8c34dd611d129f7138221617a56e72c14ce659e",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D051",
+      "label": 0,
+      "source": "PyPI/certifi/2025.8.3",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "8c8d8957f51a1c5fa37b365e3f0993a93bf3797f3b9cfc4e1da08694adae7f51",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D052",
+      "label": 1,
+      "source": "Bitdefender/2026_11-eggstreme-iocs.csv",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "304296d1803660dc0fd588d9bd4ed24dfea21cd173f70909b15e1b87aab199bb",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D053",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "ca8dd0300721ec38c7eb79a24a7a084d279c00073ed3f8850f3db2c3640ace79",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 78,
+      "flags": 18,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D054",
+      "label": 0,
+      "source": "PyPI/packaging/26.0rc1",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "15435430e6626cf75b23b236d65dc0dcfeeb96de8457bc4822b4f81b8a891cd9",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D055",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "3a0fff3ffb5e2abc3b2b8a8d6fcb4e344f7763f66e254b1cf53f980580983591",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 69,
+      "flags": 15,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D056",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "06aae89218f1dee740dd2024b2b0c2f69ddd0ee9207a924a6a4088d051b79df1",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 66,
+      "flags": 14,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D057",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "ddf81a047f1ebb15273ed24204b25d45a4233295e42c15c78938f493546a6aa0",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 63,
+      "flags": 13,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D058",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "89237e9703592b5d90b1513ff1f32bd4dda42e303e3004144c89ce1838cc377a",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D059",
+      "label": 1,
+      "source": "Bitdefender/2026_11-eggstreme-iocs.csv",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "d805042332ac9b1843910910b16b593404be6005dd5e569b9ece64af77d7395b",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 150,
+      "flags": 40,
+      "file_type": true,
+      "threat_label": true,
+      "diff": []
+    },
+    {
+      "id": "D060",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "c54e5540f5b898ac5d6318ff82b47f68968e892135599fb9bcbc37cc06dc5f44",
+      "score": 45,
+      "priority": "medium",
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 45,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 42,
+      "flags": 6,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D061",
+      "label": 0,
+      "source": "PyPI/pip/23.1.2",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "7c0d330777c29d5c61b142a07351c4414448cc797235160d355bb77a50287e21",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D062",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "bf2fdea6162d8c9b69040a8dae0f4f9399560af56572fdaa88639a0dda3c4a8b",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 69,
+      "flags": 15,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D063",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "cf66d0555675319394f4cb465450f3a8df74532b6a0a4bb161ecc272fcfac37f",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 23,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D064",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "29db22861528c5683bc24606caa5e565e25158e6fcf43d5a68a89bc28e5e62ca",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D065",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "b3fadc9d4442c79137c7bd7a9a9805758aad16e19db1036a72eedfc0688f7d14",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D066",
+      "label": 0,
+      "source": "PyPI/requests/2.31.0",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "bb3090fa9549ea1fc7222795a19ae7a9a450c1b3e88d09bfc4fdc12a3d8e2c4d",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D067",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "c4e100a6fda58055471a0421ec3d587ac961ec7156b0f204dd530b6c799149da",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 75,
+      "flags": 17,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D068",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "f5be20bd714b7e0215fec935b3ba96df76897eeccb9cea0de97041308451ddf9",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 69,
+      "flags": 15,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D069",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "f0378606d9b8d16e063d9ab406dece0547d15b0f256457003f7298c72d5cbdc1",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 92,
+      "flags": 23,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D070",
+      "label": 1,
+      "source": "Bitdefender/2026_11-eggstreme-iocs.csv",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "6cdfdce9faaecc2e6088378c08c232f6b139e59f10bce8f43ab591c4ba389b91",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D071",
+      "label": 0,
+      "source": "PyPI/certifi/2025.1.31",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "6e4db00a81ff0635809cd244bf5e989ba343fb1ec64b5dd0f258d7e5da437b4a",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D072",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "5786337df14bf0316550474acbc1ac3a6f3be640d07d624ed295840f83419e1c",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 81,
+      "flags": 19,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D073",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "cd6df9cf8d666ee4f2389d76a0775b2b5f613050468612666ff92791e0d491ce",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 69,
+      "flags": 15,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D074",
+      "label": 0,
+      "source": "PyPI/pip/26.2",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "e26018c7c92359deb47200a5f6e74357efbbaea11d76e74daf53cad9a8f5b152",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D075",
+      "label": 0,
+      "source": "PyPI/urllib3/2.2.0",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "35b9f51e3d2a327ccb2a99ba079bd3df7e5393966b1da645bdff118b676f4227",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D076",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "b2d8b28c3f8499392418a7f2e346f63bb9e62543c5e1c4432de8f10f40772386",
+      "score": 45,
+      "priority": "medium",
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 45,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 42,
+      "flags": 6,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D077",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "8f19e335e315e2d63fdb80d67b5cdff2ede39531f2ae46f5d6b221bdbd447ac1",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 81,
+      "flags": 19,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D078",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "5b4c01a8f3032c3ae2caee1ab5fa5d218efb77b370da87f10d65af710965a280",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 0,
+          "stale": false
+        }
+      },
+      "ui": 31,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D079",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "b7c694a3f439facae36406e33e8f1378e52a208617b1d13abac9c0855f870e0b",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 126,
+      "flags": 32,
+      "file_type": true,
+      "threat_label": true,
+      "diff": []
+    },
+    {
+      "id": "D080",
+      "label": 0,
+      "source": "PyPI/urllib3/2.0.4",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "62e293b6f4277cf61b5090e747cf43014d2498e3d0e9c7efa053355606e45d1b",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D081",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "bb5c186b1205ea5ab091a20053e763b719f705ab89f7807bccc3157b6be833fa",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 93,
+      "flags": 23,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D082",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "048690618eb953246785c34321c282805deb4c7f3cc5ff3a50cb9f8eb1ef4ca5",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 117,
+      "flags": 29,
+      "file_type": true,
+      "threat_label": true,
+      "diff": []
+    },
+    {
+      "id": "D083",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "78a9b526835c129a0974c310218ee56845c1e245481d4c25eba95f932b9639b3",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D084",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "421d99d993d36b1f4788afd9714397b1bcd233e9cd31a34cc1213b44b2d92c95",
+      "score": 45,
+      "priority": "medium",
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 45,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 36,
+      "flags": 4,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D085",
+      "label": 1,
+      "source": "Bitdefender/2026_11-3am-iocs.csv",
+      "kind": "sha256",
+      "batch": "649630",
+      "fingerprint": "2bdb34dc503cbe275f56651c00d5a76be372fb0d56b949f0e668c8d48941b51e",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 225,
+      "flags": 65,
+      "file_type": true,
+      "threat_label": true,
+      "diff": []
+    },
+    {
+      "id": "D086",
+      "label": 0,
+      "source": "PyPI/packaging/26.2",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "ebc0e385a1c6e6c9b1a121ebb7d69805d3a8ba283385aee69e92de959344110a",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D087",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "53b34da4a05c8797b0820a6775c00041f93942ff1124913650430f94b0220f43",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D088",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "796f4ceccc98863adcc551a9ba50c767648c4fbcdde7c53d442894fb4592cace",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": null,
+          "stale": true
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": null,
+          "stale": true
+        }
+      },
+      "ui": 33,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D089",
+      "label": 0,
+      "source": "PyPI/idna/3.17",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "c0c05cd6fb032ae2cb5497e2d1ec4062545d53cbac6284b7d45553cb44c0d614",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D090",
+      "label": 0,
+      "source": "PyPI/packaging/26.0",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "145e024efabc860f442b3e4689bbfdc7431f38a5e0af94d124cbcef6ae5d6439",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D091",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "87ff62577aee056f7f9ac713a444b1d9cd2f88ba39074ec61e1a08434a8d4f9d",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D092",
+      "label": 0,
+      "source": "PyPI/urllib3/2.6.2",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "c1edda1e8b3572627347c0e87ef3ef76d2940052dd504388709dc7673bc58b54",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D093",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "6c140902438cb47c8c26ed70dfa45ed3015eef182d3aa92dd9852abdf1b92735",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 66,
+      "flags": 14,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D094",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "930524e2a720163873f3bb2022438a39f81acf3390a8a1d63dee6c0fc89e87a9",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 159,
+      "flags": 43,
+      "file_type": true,
+      "threat_label": true,
+      "diff": []
+    },
+    {
+      "id": "D095",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "dcd6d5c21f380edbf3c86c0d4d5b86452baf30f2c869081688b2e80cd8833b89",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 66,
+      "flags": 14,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D096",
+      "label": 0,
+      "source": "PyPI/urllib3/1.26.10",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "db0934e968c8667612b1c112118a838541bc3eb5a6e027e24b8101a637e3bc66",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D097",
+      "label": 1,
+      "source": "Bitdefender/2026_11-eggstreme-iocs.csv",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "ed11e9454d2d16e91ac77bdb0a98cb93f016f43740a4b13ef72b45f125fe1f96",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D098",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "b777e848cb190a698771c301f72eccd47b8746ab39a0740bd7dcf086226223ec",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D099",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "efe5c0f263f075f3143a56e3d7739c846c8f08c46b65549a1b7087ae13f24fbc",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 66,
+      "flags": 14,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D100",
+      "label": 1,
+      "source": "Bitdefender/2026_11-eggstreme-iocs.csv",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "db45147b7765615d13a94fc9fd1516ebf2d2173f138df4804844be657f05670a",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D101",
+      "label": 1,
+      "source": "Bitdefender/2026_11-eggstreme-iocs.csv",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "770b9ad9fafcb3f664a082b1c5295fc2ac08dda4fee5347cea56b6693f6c6134",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D102",
+      "label": 0,
+      "source": "PyPI/idna/3.12",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "5f8b3cdcb716536f0eeb9f7800b90b4b6ddedacf24712485faba56180f0d06c7",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D103",
+      "label": 0,
+      "source": "PyPI/packaging/23.2",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "535448e558cc5b878755705322feda312ec872165378115d29db046ee3c0e0e8",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D108",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "e5cba4b663390df8b91b254bd80eb5cb550dac9c13bb353be765bda2fa7c38fc",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 23,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D109",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "4300b693f50b4891794292f358a9ad63b22fda646e7df7122f880acf592431de",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D111",
+      "label": 0,
+      "source": "PyPI/idna/3.21",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "63553eb76c849329c757bea17fa4c9d4d17bd730e9c90021fa51194c94e0f7dc",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D114",
+      "label": 0,
+      "source": "PyPI/idna/3.22",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "e2c570aef2982b0894d2acd660c3142073baa388567dd6053ccf01ed4c238eda",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D116",
+      "label": 0,
+      "source": "PyPI/packaging/26.0rc2",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "82b6359cdb6d2971662d0c986662adb884f689a275e0445a2743be7318725249",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D118",
+      "label": 0,
+      "source": "PyPI/urllib3/2.7.0",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "bf99fe4e2aa472863a7c4d7b8c8fbc25c4cd5e9fa28ec018d488f91c55113edb",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D120",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "8c29da87d7c382e27c7994bc7571b82ce1947e6ce33e3d64c6a44160ba7febb8",
+      "score": 70,
+      "priority": "high",
+      "result": "FP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 20,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 50,
+          "stale": false
+        }
+      },
+      "ui": 39,
+      "flags": 2,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D124",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "e0b6960257a29c3dadadf6d4bd4f1b25957e04883569421749c982d49e8baee9",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 0,
+          "stale": false
+        }
+      },
+      "ui": 31,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D128",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "1b7fa58060aed9d98c84337cf73a0717dd9cff5594e428d7132952bed20f53c3",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 75,
+      "flags": 17,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D129",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "149b6008a2abdf0f8ad8988816df6baf0ba3311bb013f882b34b2495c5e874ca",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 60,
+      "flags": 12,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D130",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "bf2931977046b0b136242f8455b10f083af0334e03a1216e06686460b9cb9940",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 74,
+      "flags": 17,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D131",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "8c8bae61414c41d68682393153d4848e9a7507e4a915a472a6e916dca8ff4d7d",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D133",
+      "label": 1,
+      "source": "Bitdefender/2026_12-pendlock-iocs.csv",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "c5ac6717de595dd7b839f87ed232c34b95c9be7eadaea9bcc131b0b3b9f02e46",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D134",
+      "label": 0,
+      "source": "PyPI/certifi/2023.5.7",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "577334809529a96584e2d29007cc96a21d693fddefac8d45d212dc46c6720dc5",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D136",
+      "label": 0,
+      "source": "PyPI/requests/2.32.2",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "2d0bb2c7394d3c56ad355eff79ff673a47edaa35fba9806c2f8b07d90f0a26f3",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D139",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "9920e80a4901c154adbd91694c638b33a001675d4c6078d497135b839af9de5d",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 60,
+      "flags": 12,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D140",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "569b60115c1e86e8d9d34fd08ff5d9290ea48c82b43728882bd059a1730cffcc",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 72,
+      "flags": 16,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D142",
+      "label": 0,
+      "source": "PyPI/urllib3/2.0.6",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "43da60cbe4e2d4335a070e0bc3c23d44d0ecf1c684b49c40f2c90b87dc909124",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D143",
+      "label": 1,
+      "source": "Bitdefender/2026_11-3am-iocs.csv",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "57da6f5cbce4da76adc7948756fe705b810b24e8bb5c71e401e6621c6f381ef9",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D144",
+      "label": 1,
+      "source": "OpenPhish",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "299ceb4f4fb209b07efe6df59f8aac706d7676a31f0a3abf724950f8b498f0ed",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 72,
+      "flags": 16,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D145",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "0630acc1a365ff5ff88fa46ea4464e4fad49c04f054b218da2cd88c57d022097",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 23,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D146",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "78cfc7249c36e14d06293b6f37327a0eb5a11c29bf6fa23fc50faccb1c69ac47",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D147",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "f4631b8490aa4751272059b0c3b36eefcef41a336c6a5ecaf7b38850d0e91935",
+      "score": 30,
+      "priority": "medium",
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 30,
+          "stale": false
+        }
+      },
+      "ui": 33,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D149",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "1f07257617805fdf11ae7a34b7155814cc031aefdb124adce529a1529cb96fd7",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 0,
+          "stale": false
+        }
+      },
+      "ui": 31,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D150",
+      "label": 1,
+      "source": "Bitdefender/2026_11-3am-iocs.csv",
+      "kind": "md5",
+      "batch": "273d7c",
+      "fingerprint": "045911519be063d7812a41eb938c4ffbb80649ae1d937775ae83d7267da51dc7",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D153",
+      "label": 0,
+      "source": "PyPI/pip/23.1",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "daa17e05f6c8f16c34353967e7f08c549c345b6681d44191cc6a3ccc6dee6bdc",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 28,
+      "flags": 0,
+      "file_type": true,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D160",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "2774f6d93d0fa2be3428f6585403674ca9b85ca7355485116406e63713172926",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 23,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D162",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "80347f07c0b83136ac38c10d3d84817e809f903049a53aa46bbf3a79236b1911",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 0,
+          "stale": false
+        }
+      },
+      "ui": 31,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D176",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "d402ebdce78089aa73e3f6986a2e33c417f4a974e7dc1a93fd3a886730157cf7",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D177",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "6eb1712226a1a75b7483dd34f10566719633b70208af399525160827b51ca7ac",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 23,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D179",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "470991dfc66cfe5fec607708d3cd31bbded73d205cb1d5900121ef9e3e8a6c0d",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D181",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "d6646cf2375f76153e2f68e365c2082bc65c7937202b60f5e8a5305665863f7e",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 0,
+          "stale": false
+        }
+      },
+      "ui": 30,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D182",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "ba0f7a72911883483c75fc33c441b86fc9631736a085203856e07dfe827a4e3e",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 0,
+          "stale": false
+        }
+      },
+      "ui": 30,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D183",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "0fea8eb70fca2c5de6acbd1a9f220c1b38282f48a98106579859b6c09989542b",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 0,
+          "stale": false
+        }
+      },
+      "ui": 30,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D184",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "a63caf5398d675722703b19a1de2b549b4a1df930129e5794113dafa9d68b8fb",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 0,
+          "stale": false
+        }
+      },
+      "ui": 30,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D185",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "bb4f5235acf8ba27c9d4346e81ce8299c3ed029b1799c9df6797209923746995",
+      "score": 30,
+      "priority": "medium",
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 20,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 10,
+          "stale": false
+        }
+      },
+      "ui": 39,
+      "flags": 2,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D187",
+      "label": 0,
+      "source": "GitHub Meta",
+      "kind": "ipv4",
+      "batch": "11a1aa",
+      "fingerprint": "b93cf90d4a4c36699045abd95784824608fd712ea0fdb182c8a2bddf0ab477b8",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "AbuseIPDB": {
+          "status": "matched",
+          "http": 200,
+          "checks": 10,
+          "points": 0,
+          "stale": false
+        }
+      },
+      "ui": 30,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D194",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "b2b3ec1bba2058c19c8f66c58374da117b4f1ca89d861ada850b565aee542d67",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D200",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "b9e9eae79a2f9ce71a2abcb965513009193e7aab916e34ddaa1b3366edf5566a",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 23,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D204",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "918ed6fc43f970c8d9a64c7625017eb34a91adbc441acbccc8668e255899f237",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D217",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "90e654304b2cefea341a61c85097eee6d66994b4f5aa280c5d32fe7d9679eefd",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D220",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "370e527a2886bc5e5669dd28bbfb63e43f19dd6fae54e3a4c4df2f20d03a4a35",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 156,
+      "flags": 42,
+      "file_type": true,
+      "threat_label": true,
+      "diff": []
+    },
+    {
+      "id": "D224",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "bda275985151550888224e96782e0a4795b5bd12f959884aa202e4f48a8aaebd",
+      "score": 20,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 20,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 27,
+      "flags": 1,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D236",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "26e2b114ac109e3a9d3ea1566f2747adce24637221a0e17fbfff1ba1499e5542",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 23,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D237",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "e01e04ec560fadf79cd5ffc0f15cfae5e700d6c6c7273e496684981ce3232a45",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D239",
+      "label": 1,
+      "source": "Bitdefender/2026_12-pendlock-iocs.csv",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "25b2efe34881d50cb73eb054c2f1f9ffc26a7e6e2d36e52da5e86ad396cf72a9",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 165,
+      "flags": 45,
+      "file_type": true,
+      "threat_label": true,
+      "diff": []
+    },
+    {
+      "id": "D240",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "5121908e8b97e88f7ceb0c315d5c55535aabd440fd3626d0f7753bf3d742e522",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D241",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "3aa0e6295eef51378ca3860bba32d4be29f0a5097307a798cc6b491bc383339a",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D242",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "5c909ba94925a838d14b7b37880a99166d5a9bf80ac9ba02dde10eeb0165177b",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": null,
+          "stale": true
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D243",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "0b7d90a99242cac7e6af27bd28f62d9f1a12c98c5421b4cb93ef8738c1e26d71",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D244",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "b621169333a442cd7aa34395258487dc0eb8452f4e9d9beba9e934ad84a61210",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D245",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "ae49ba17a3351a7d9211bc3376329af674e46c1023217e4298056e2cc886aeb4",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D246",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "ba5815b16c1023fe00efe6565b55bf746a4fa486bc02fed147a2b791fcbd368a",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D247",
+      "label": 1,
+      "source": "Bitdefender/2026_12-pendlock-iocs.csv",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "5466dee4a3fa00b7ee517fde9d9ed74a09d3fc19f73b33d81051f72b7d62a595",
+      "score": 60,
+      "priority": "high",
+      "result": "TP",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 17,
+          "points": 60,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 138,
+      "flags": 36,
+      "file_type": true,
+      "threat_label": true,
+      "diff": []
+    },
+    {
+      "id": "D248",
+      "label": 1,
+      "source": "Bitdefender/2026_08-silkparasite-iocs.csv",
+      "kind": "sha256",
+      "batch": "739341",
+      "fingerprint": "d1fa144b147db1c39c62f45a8715258519dc4d97404b229ebeb9fe26d9313d6a",
+      "score": null,
+      "priority": null,
+      "result": "FN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D249",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "181f689ed6e076f7a3f894714ff5f91f4ab6dd87bb3fa90f8bc0cb56493f5926",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 23,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D250",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "8ca9dfb3f657b204113bd92e0c7ed2ff3a3ea821049937a9215d2a46597f924a",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D251",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "c1f14283a37685cd1dbae0fd4cc3484773f2ca46052989b15624372a0223dc04",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 23,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D252",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "c401af41724fed3ffde56fda9efbebe159be505328168149d13a61387da67db1",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D255",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "a0855948d16b3af6ca667011e11725882aa550598bff683341d91082ee28d1b2",
+      "score": null,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "no_match",
+          "http": 404,
+          "checks": 0,
+          "points": null,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 14,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D256",
+      "label": 0,
+      "source": "Public website",
+      "kind": "url",
+      "batch": "759b3f",
+      "fingerprint": "15679179ff391e432a7ca3c5fbbf4b2ae149e3fd3caf281e7aa76df35422a2db",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    },
+    {
+      "id": "D257",
+      "label": 0,
+      "source": "Public project",
+      "kind": "domain",
+      "batch": "be3a05",
+      "fingerprint": "3d67884fa2715c853f9590808b3822808774030dd46cccbf6609b4cb5823f3e6",
+      "score": 0,
+      "priority": null,
+      "result": "TN",
+      "providers": {
+        "VirusTotal": {
+          "status": "matched",
+          "http": 200,
+          "checks": 16,
+          "points": 0,
+          "stale": false
+        },
+        "ThreatFox": {
+          "status": "no_match",
+          "http": 200,
+          "checks": 2,
+          "points": null,
+          "stale": false
+        }
+      },
+      "ui": 24,
+      "flags": 0,
+      "file_type": false,
+      "threat_label": false,
+      "diff": []
+    }
+  ]
+}

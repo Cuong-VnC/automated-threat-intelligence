@@ -1,0 +1,2891 @@
+{
+  "schema_version": "enriched-1.0",
+  "source_schema_version": null,
+  "origin": "manual",
+  "source_run_id": null,
+  "source_generated_at": null,
+  "sources": [],
+  "enrichment_run_id": "1e9ae6701901459499cb8c9e4897b527",
+  "generated_at": "2026-12-19T08:47:22.644444+00:00",
+  "mode": "live",
+  "policy_version": "1.0",
+  "run_status": "complete",
+  "alerts": [
+    {
+      "alert_id": "M-001",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 73,
+      "assessment": {
+        "score": 0,
+        "confidence": 1,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            0,
+            "0 độc hại, 0 nghi vấn"
+          ],
+          [
+            "AbuseIPDB",
+            0,
+            "AbuseIPDB 0/100 · 30 ngày"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          23
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "ipv4",
+          "display": "1[.]1[.]1[.]1",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 23,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "0 độc hại, 0 nghi vấn",
+              "observed": "2026-12-19T08:27:07+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 45,
+              "check_id": 127,
+              "fetched": "2026-12-19T08:40:17.085801+00:00",
+              "expires": "2026-12-19T14:40:17.085801+00:00"
+            },
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "AbuseIPDB 0/100 · 30 ngày",
+              "observed": "2026-12-19T05:58:56+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": 46,
+              "check_id": 128,
+              "fetched": "2026-12-19T08:40:18.266600+00:00",
+              "expires": "2026-12-19T14:40:18.266600+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 129,
+              "fetched": null,
+              "expires": null
+            }
+          ],
+          "assessment": {
+            "score": 0,
+            "confidence": 1,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                0,
+                "0 độc hại, 0 nghi vấn"
+              ],
+              [
+                "AbuseIPDB",
+                0,
+                "AbuseIPDB 0/100 · 30 ngày"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-002",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 74,
+      "assessment": {
+        "score": 0,
+        "confidence": 1,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            0,
+            "0 độc hại, 0 nghi vấn"
+          ],
+          [
+            "AbuseIPDB",
+            0,
+            "AbuseIPDB 0/100 · 30 ngày"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          24
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "ipv4",
+          "display": "1[.]0[.]0[.]1",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 24,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "0 độc hại, 0 nghi vấn",
+              "observed": "2026-12-18T22:24:30+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 47,
+              "check_id": 130,
+              "fetched": "2026-12-19T08:40:19.171378+00:00",
+              "expires": "2026-12-19T14:40:19.171378+00:00"
+            },
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "AbuseIPDB 0/100 · 30 ngày",
+              "observed": "2026-12-18T14:12:55+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": 48,
+              "check_id": 131,
+              "fetched": "2026-12-19T08:40:20.174390+00:00",
+              "expires": "2026-12-19T14:40:20.174390+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 132,
+              "fetched": null,
+              "expires": null
+            }
+          ],
+          "assessment": {
+            "score": 0,
+            "confidence": 1,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                0,
+                "0 độc hại, 0 nghi vấn"
+              ],
+              [
+                "AbuseIPDB",
+                0,
+                "AbuseIPDB 0/100 · 30 ngày"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-003",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 75,
+      "assessment": {
+        "score": 10,
+        "confidence": 1,
+        "direct": 1,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            10,
+            "0 độc hại, 1 nghi vấn"
+          ],
+          [
+            "AbuseIPDB",
+            0,
+            "AbuseIPDB 0/100 · 30 ngày"
+          ]
+        ],
+        "uncertain": true,
+        "state": "assessed",
+        "ties": [
+          25
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "ipv4",
+          "display": "8[.]8[.]4[.]4",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 25,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 10,
+              "signal": "0 độc hại, 1 nghi vấn",
+              "observed": "2026-12-19T06:17:19+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 49,
+              "check_id": 133,
+              "fetched": "2026-12-19T08:40:21.361233+00:00",
+              "expires": "2026-12-19T14:40:21.361233+00:00"
+            },
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "AbuseIPDB 0/100 · 30 ngày",
+              "observed": "2026-12-19T03:53:29+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": 50,
+              "check_id": 134,
+              "fetched": "2026-12-19T08:40:22.503944+00:00",
+              "expires": "2026-12-19T14:40:22.503944+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 135,
+              "fetched": null,
+              "expires": null
+            }
+          ],
+          "assessment": {
+            "score": 10,
+            "confidence": 1,
+            "direct": 1,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                10,
+                "0 độc hại, 1 nghi vấn"
+              ],
+              [
+                "AbuseIPDB",
+                0,
+                "AbuseIPDB 0/100 · 30 ngày"
+              ]
+            ],
+            "uncertain": true
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-004",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 76,
+      "assessment": {
+        "score": 10,
+        "confidence": 1,
+        "direct": 1,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            10,
+            "0 độc hại, 1 nghi vấn"
+          ],
+          [
+            "AbuseIPDB",
+            0,
+            "AbuseIPDB 0/100 · 30 ngày"
+          ]
+        ],
+        "uncertain": true,
+        "state": "assessed",
+        "ties": [
+          26
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "ipv4",
+          "display": "9[.]9[.]9[.]9",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 26,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 10,
+              "signal": "0 độc hại, 1 nghi vấn",
+              "observed": "2026-12-18T14:06:18+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 51,
+              "check_id": 136,
+              "fetched": "2026-12-19T08:40:23.503013+00:00",
+              "expires": "2026-12-19T14:40:23.503013+00:00"
+            },
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "AbuseIPDB 0/100 · 30 ngày",
+              "observed": "2026-12-19T03:27:03+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": 52,
+              "check_id": 137,
+              "fetched": "2026-12-19T08:40:24.527416+00:00",
+              "expires": "2026-12-19T14:40:24.527416+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 138,
+              "fetched": null,
+              "expires": null
+            }
+          ],
+          "assessment": {
+            "score": 10,
+            "confidence": 1,
+            "direct": 1,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                10,
+                "0 độc hại, 1 nghi vấn"
+              ],
+              [
+                "AbuseIPDB",
+                0,
+                "AbuseIPDB 0/100 · 30 ngày"
+              ]
+            ],
+            "uncertain": true
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-005",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 77,
+      "assessment": {
+        "score": 20,
+        "confidence": 1,
+        "direct": 1,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            20,
+            "1 độc hại, 1 nghi vấn"
+          ],
+          [
+            "AbuseIPDB",
+            0,
+            "AbuseIPDB 0/100 · 30 ngày"
+          ]
+        ],
+        "uncertain": true,
+        "state": "assessed",
+        "ties": [
+          27
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "ipv4",
+          "display": "149[.]112[.]112[.]112",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 27,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 20,
+              "signal": "1 độc hại, 1 nghi vấn",
+              "observed": "2026-12-19T00:01:33+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 53,
+              "check_id": 139,
+              "fetched": "2026-12-19T08:41:17.168122+00:00",
+              "expires": "2026-12-19T14:41:17.168122+00:00"
+            },
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "AbuseIPDB 0/100 · 30 ngày",
+              "observed": "2026-12-17T23:17:12+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": 54,
+              "check_id": 140,
+              "fetched": "2026-12-19T08:41:18.138430+00:00",
+              "expires": "2026-12-19T14:41:18.138430+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 141,
+              "fetched": null,
+              "expires": null
+            }
+          ],
+          "assessment": {
+            "score": 20,
+            "confidence": 1,
+            "direct": 1,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                20,
+                "1 độc hại, 1 nghi vấn"
+              ],
+              [
+                "AbuseIPDB",
+                0,
+                "AbuseIPDB 0/100 · 30 ngày"
+              ]
+            ],
+            "uncertain": true
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-006",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 78,
+      "assessment": {
+        "score": 0,
+        "confidence": 1,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            0,
+            "0 độc hại, 0 nghi vấn"
+          ],
+          [
+            "AbuseIPDB",
+            0,
+            "outdated"
+          ]
+        ],
+        "uncertain": true,
+        "state": "assessed",
+        "ties": [
+          28
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "ipv4",
+          "display": "9[.]9[.]9[.]11",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 28,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "0 độc hại, 0 nghi vấn",
+              "observed": "2026-12-19T02:15:18+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 55,
+              "check_id": 142,
+              "fetched": "2026-12-19T08:41:19.964420+00:00",
+              "expires": "2026-12-19T14:41:19.964420+00:00"
+            },
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "AbuseIPDB 0/100 · 30 ngày",
+              "observed": "2026-08-03T20:18:14+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": 56,
+              "check_id": 143,
+              "fetched": "2026-12-19T08:41:20.862088+00:00",
+              "expires": "2026-12-19T14:41:20.862088+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 144,
+              "fetched": null,
+              "expires": null
+            }
+          ],
+          "assessment": {
+            "score": 0,
+            "confidence": 1,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                0,
+                "0 độc hại, 0 nghi vấn"
+              ],
+              [
+                "AbuseIPDB",
+                0,
+                "outdated"
+              ]
+            ],
+            "uncertain": true
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-007",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 79,
+      "assessment": {
+        "score": 0,
+        "confidence": 1,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            0,
+            "0 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          29
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "domain",
+          "display": "python[.]org",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 29,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "0 độc hại, 0 nghi vấn",
+              "observed": "2026-12-19T00:08:10+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 57,
+              "check_id": 145,
+              "fetched": "2026-12-19T08:41:22.198320+00:00",
+              "expires": "2026-12-19T14:41:22.198320+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 146,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 58,
+              "check_id": 147,
+              "fetched": "2026-12-19T08:41:23.367981+00:00",
+              "expires": "2026-12-19T09:41:23.367981+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 0,
+            "confidence": 1,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                0,
+                "0 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-008",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 80,
+      "assessment": {
+        "score": 0,
+        "confidence": 1,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            0,
+            "0 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          30
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "domain",
+          "display": "mozilla[.]org",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 30,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "0 độc hại, 0 nghi vấn",
+              "observed": "2026-12-19T00:23:04+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 59,
+              "check_id": 148,
+              "fetched": "2026-12-19T08:41:25.478322+00:00",
+              "expires": "2026-12-19T14:41:25.478322+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 149,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 60,
+              "check_id": 150,
+              "fetched": "2026-12-19T08:41:26.458355+00:00",
+              "expires": "2026-12-19T09:41:26.458355+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 0,
+            "confidence": 1,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                0,
+                "0 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-009",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 81,
+      "assessment": {
+        "score": 0,
+        "confidence": 1,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            0,
+            "0 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          31
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "domain",
+          "display": "wikipedia[.]org",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 31,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "0 độc hại, 0 nghi vấn",
+              "observed": "2026-12-18T11:36:29+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 61,
+              "check_id": 151,
+              "fetched": "2026-12-19T08:42:17.926679+00:00",
+              "expires": "2026-12-19T14:42:17.926679+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 152,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 62,
+              "check_id": 153,
+              "fetched": "2026-12-19T08:42:19.571896+00:00",
+              "expires": "2026-12-19T09:42:19.571896+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 0,
+            "confidence": 1,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                0,
+                "0 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-010",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 82,
+      "assessment": {
+        "score": 0,
+        "confidence": 1,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            0,
+            "0 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          32
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "domain",
+          "display": "w3[.]org",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 32,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "0 độc hại, 0 nghi vấn",
+              "observed": "2026-12-18T23:07:54+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 63,
+              "check_id": 154,
+              "fetched": "2026-12-19T08:42:21.505400+00:00",
+              "expires": "2026-12-19T14:42:21.505400+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 155,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 64,
+              "check_id": 156,
+              "fetched": "2026-12-19T08:42:22.689749+00:00",
+              "expires": "2026-12-19T09:42:22.689749+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 0,
+            "confidence": 1,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                0,
+                "0 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-011",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 83,
+      "assessment": {
+        "score": 0,
+        "confidence": 1,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            0,
+            "0 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          33
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "domain",
+          "display": "ietf[.]org",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 33,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "0 độc hại, 0 nghi vấn",
+              "observed": "2026-12-19T05:16:54+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 65,
+              "check_id": 157,
+              "fetched": "2026-12-19T08:42:23.548425+00:00",
+              "expires": "2026-12-19T14:42:23.548425+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 158,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 66,
+              "check_id": 159,
+              "fetched": "2026-12-19T08:42:25.383966+00:00",
+              "expires": "2026-12-19T09:42:25.383966+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 0,
+            "confidence": 1,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                0,
+                "0 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-012",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 84,
+      "assessment": {
+        "score": 20,
+        "confidence": 2,
+        "direct": 1,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            20,
+            "1 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          34
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "domain",
+          "display": "pypi[.]org",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 34,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 20,
+              "signal": "1 độc hại, 0 nghi vấn",
+              "observed": "2026-12-19T02:31:47+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 67,
+              "check_id": 160,
+              "fetched": "2026-12-19T08:42:26.518327+00:00",
+              "expires": "2026-12-19T14:42:26.518327+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 161,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 68,
+              "check_id": 162,
+              "fetched": "2026-12-19T08:42:27.598043+00:00",
+              "expires": "2026-12-19T09:42:27.598043+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 20,
+            "confidence": 2,
+            "direct": 1,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                20,
+                "1 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-013",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 85,
+      "assessment": {
+        "score": 0,
+        "confidence": 1,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            0,
+            "0 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          35
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "url",
+          "display": "hxxps://docs[.]python[.]org/3/",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 35,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "0 độc hại, 0 nghi vấn",
+              "observed": "2026-12-18T23:39:54+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 69,
+              "check_id": 163,
+              "fetched": "2026-12-19T08:43:17.481372+00:00",
+              "expires": "2026-12-19T14:43:17.481372+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 164,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 70,
+              "check_id": 165,
+              "fetched": "2026-12-19T08:43:18.202617+00:00",
+              "expires": "2026-12-19T09:43:18.202617+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 0,
+            "confidence": 1,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                0,
+                "0 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-014",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 86,
+      "assessment": {
+        "score": 0,
+        "confidence": 1,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            0,
+            "0 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          36
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "url",
+          "display": "hxxps://www[.]mozilla[.]org/",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 36,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "0 độc hại, 0 nghi vấn",
+              "observed": "2026-12-18T15:52:00+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 71,
+              "check_id": 166,
+              "fetched": "2026-12-19T08:43:20.677620+00:00",
+              "expires": "2026-12-19T14:43:20.677620+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 167,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 72,
+              "check_id": 168,
+              "fetched": "2026-12-19T08:43:21.468000+00:00",
+              "expires": "2026-12-19T09:43:21.468000+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 0,
+            "confidence": 1,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                0,
+                "0 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-015",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 87,
+      "assessment": {
+        "score": 0,
+        "confidence": 1,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            0,
+            "0 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          37
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "url",
+          "display": "hxxps://www[.]wikipedia[.]org/",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 37,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "0 độc hại, 0 nghi vấn",
+              "observed": "2026-12-18T23:48:55+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 73,
+              "check_id": 169,
+              "fetched": "2026-12-19T08:43:23.961159+00:00",
+              "expires": "2026-12-19T14:43:23.961159+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 170,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 74,
+              "check_id": 171,
+              "fetched": "2026-12-19T08:43:25.277032+00:00",
+              "expires": "2026-12-19T09:43:25.277032+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 0,
+            "confidence": 1,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                0,
+                "0 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-016",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 88,
+      "assessment": {
+        "score": 0,
+        "confidence": 1,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            0,
+            "0 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          38
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "url",
+          "display": "hxxps://www[.]w3[.]org/",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 38,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "0 độc hại, 0 nghi vấn",
+              "observed": "2026-12-18T10:51:43+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 75,
+              "check_id": 172,
+              "fetched": "2026-12-19T08:43:26.496693+00:00",
+              "expires": "2026-12-19T14:43:26.496693+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 173,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 76,
+              "check_id": 174,
+              "fetched": "2026-12-19T08:43:27.248409+00:00",
+              "expires": "2026-12-19T09:43:27.248409+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 0,
+            "confidence": 1,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                0,
+                "0 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-017",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 89,
+      "assessment": {
+        "score": 0,
+        "confidence": 1,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            0,
+            "0 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          39
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "url",
+          "display": "hxxps://www[.]ietf[.]org/",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 39,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 0,
+              "signal": "0 độc hại, 0 nghi vấn",
+              "observed": "2026-12-12T20:52:27+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 77,
+              "check_id": 175,
+              "fetched": "2026-12-19T08:44:18.098470+00:00",
+              "expires": "2026-12-19T14:44:18.098470+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 176,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 78,
+              "check_id": 177,
+              "fetched": "2026-12-19T08:44:19.432088+00:00",
+              "expires": "2026-12-19T09:44:19.432088+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 0,
+            "confidence": 1,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                0,
+                "0 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-018",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 90,
+      "assessment": {
+        "score": 20,
+        "confidence": 2,
+        "direct": 1,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            20,
+            "1 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          40
+        ]
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "url",
+          "display": "hxxps://pypi[.]org/",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 40,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 20,
+              "signal": "1 độc hại, 0 nghi vấn",
+              "observed": "2026-12-18T21:16:35+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 79,
+              "check_id": 178,
+              "fetched": "2026-12-19T08:44:21.106610+00:00",
+              "expires": "2026-12-19T14:44:21.106610+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 179,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 80,
+              "check_id": 180,
+              "fetched": "2026-12-19T08:44:22.033390+00:00",
+              "expires": "2026-12-19T09:44:22.033390+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 20,
+            "confidence": 2,
+            "direct": 1,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                20,
+                "1 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-019",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 91,
+      "assessment": {
+        "score": null,
+        "confidence": 0,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [],
+        "uncertain": false,
+        "state": "no_evidence",
+        "ties": []
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "md5",
+          "display": "4ed9b13ac7a4b0d937dbd3fbfa62c604",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 41,
+          "providers": [
+            {
+              "status": "no_match",
+              "http": 404,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 81,
+              "check_id": 181,
+              "fetched": "2026-12-19T08:44:24.253377+00:00",
+              "expires": "2026-12-19T09:44:24.253377+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 182,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 82,
+              "check_id": 183,
+              "fetched": "2026-12-19T08:44:25.707172+00:00",
+              "expires": "2026-12-19T09:44:25.707172+00:00"
+            }
+          ],
+          "assessment": {
+            "score": null,
+            "confidence": 0,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-020",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 92,
+      "assessment": {
+        "score": 60,
+        "confidence": 2,
+        "direct": 1,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            60,
+            "65 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          42
+        ]
+      },
+      "suggested_priority": "high",
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "md5",
+          "display": "29efd64dd3c7fe1e2b022b7ad73a1ba5",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 42,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 60,
+              "signal": "65 độc hại, 0 nghi vấn",
+              "observed": "2026-12-16T06:38:01+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 83,
+              "check_id": 184,
+              "fetched": "2026-12-19T08:44:26.654948+00:00",
+              "expires": "2026-12-20T08:44:26.654948+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 185,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 84,
+              "check_id": 186,
+              "fetched": "2026-12-19T08:44:27.464958+00:00",
+              "expires": "2026-12-19T09:44:27.466865+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 60,
+            "confidence": 2,
+            "direct": 1,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                60,
+                "65 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-021",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 93,
+      "assessment": {
+        "score": 60,
+        "confidence": 2,
+        "direct": 1,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            60,
+            "51 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          43
+        ]
+      },
+      "suggested_priority": "high",
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "md5",
+          "display": "a363c1529033fb6017985ce07ab0ad57",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 43,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 60,
+              "signal": "51 độc hại, 0 nghi vấn",
+              "observed": "2026-12-12T06:05:37+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 85,
+              "check_id": 187,
+              "fetched": "2026-12-19T08:45:18.209819+00:00",
+              "expires": "2026-12-20T08:45:18.209819+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 188,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 86,
+              "check_id": 189,
+              "fetched": "2026-12-19T08:45:19.061377+00:00",
+              "expires": "2026-12-19T09:45:19.061377+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 60,
+            "confidence": 2,
+            "direct": 1,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                60,
+                "51 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-022",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 94,
+      "assessment": {
+        "score": null,
+        "confidence": 0,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [],
+        "uncertain": false,
+        "state": "no_evidence",
+        "ties": []
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "md5",
+          "display": "5e21c73c6e055b67ce1d3311092e09f1",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 44,
+          "providers": [
+            {
+              "status": "no_match",
+              "http": 404,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 87,
+              "check_id": 190,
+              "fetched": "2026-12-19T08:45:21.234558+00:00",
+              "expires": "2026-12-19T09:45:21.234558+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 191,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 88,
+              "check_id": 192,
+              "fetched": "2026-12-19T08:45:22.029852+00:00",
+              "expires": "2026-12-19T09:45:22.029852+00:00"
+            }
+          ],
+          "assessment": {
+            "score": null,
+            "confidence": 0,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-023",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 95,
+      "assessment": {
+        "score": 60,
+        "confidence": 2,
+        "direct": 1,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            60,
+            "35 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          45
+        ]
+      },
+      "suggested_priority": "high",
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "md5",
+          "display": "b89966529371bd7585c83267ea6d17d6",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 45,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 60,
+              "signal": "35 độc hại, 0 nghi vấn",
+              "observed": "2026-12-13T05:03:02+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 89,
+              "check_id": 193,
+              "fetched": "2026-12-19T08:45:24.316740+00:00",
+              "expires": "2026-12-20T08:45:24.316740+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 194,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 90,
+              "check_id": 195,
+              "fetched": "2026-12-19T08:45:25.174481+00:00",
+              "expires": "2026-12-19T09:45:25.174481+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 60,
+            "confidence": 2,
+            "direct": 1,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                60,
+                "35 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-024",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 96,
+      "assessment": {
+        "score": 60,
+        "confidence": 2,
+        "direct": 1,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            60,
+            "33 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          46
+        ]
+      },
+      "suggested_priority": "high",
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "md5",
+          "display": "0f2404810a20ad1c265a94cf7643e38f",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 46,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 60,
+              "signal": "33 độc hại, 0 nghi vấn",
+              "observed": "2026-12-19T05:44:43+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 91,
+              "check_id": 196,
+              "fetched": "2026-12-19T08:45:26.733750+00:00",
+              "expires": "2026-12-20T08:45:26.733750+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 197,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 92,
+              "check_id": 198,
+              "fetched": "2026-12-19T08:45:28.016429+00:00",
+              "expires": "2026-12-19T09:45:28.016429+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 60,
+            "confidence": 2,
+            "direct": 1,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                60,
+                "33 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-025",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 97,
+      "assessment": {
+        "score": 60,
+        "confidence": 2,
+        "direct": 1,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            60,
+            "56 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          47
+        ]
+      },
+      "suggested_priority": "high",
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "sha256",
+          "display": "0c1abd84493b0f6b8599c643fdfa448c3f48b50035f2df16e09f4d1f803e39b7",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 47,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 60,
+              "signal": "56 độc hại, 0 nghi vấn",
+              "observed": "2026-12-19T06:06:38+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 93,
+              "check_id": 199,
+              "fetched": "2026-12-19T08:46:18.463225+00:00",
+              "expires": "2026-12-20T08:46:18.463225+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 200,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 94,
+              "check_id": 201,
+              "fetched": "2026-12-19T08:46:19.268826+00:00",
+              "expires": "2026-12-19T09:46:19.268826+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 60,
+            "confidence": 2,
+            "direct": 1,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                60,
+                "56 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-026",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 98,
+      "assessment": {
+        "score": 60,
+        "confidence": 2,
+        "direct": 1,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            60,
+            "48 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          48
+        ]
+      },
+      "suggested_priority": "high",
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "sha256",
+          "display": "56813d5b3e613d332cb471b1a777c111a87cb16bfa568a23b639f7bc16b17666",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 48,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 60,
+              "signal": "48 độc hại, 0 nghi vấn",
+              "observed": "2026-12-19T06:07:54+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 95,
+              "check_id": 202,
+              "fetched": "2026-12-19T08:46:21.631176+00:00",
+              "expires": "2026-12-20T08:46:21.631176+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 203,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 96,
+              "check_id": 204,
+              "fetched": "2026-12-19T08:46:22.670908+00:00",
+              "expires": "2026-12-19T09:46:22.670908+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 60,
+            "confidence": 2,
+            "direct": 1,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                60,
+                "48 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-027",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 99,
+      "assessment": {
+        "score": 60,
+        "confidence": 2,
+        "direct": 1,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [
+          [
+            "VirusTotal",
+            60,
+            "23 độc hại, 0 nghi vấn"
+          ]
+        ],
+        "uncertain": false,
+        "state": "assessed",
+        "ties": [
+          49
+        ]
+      },
+      "suggested_priority": "high",
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "sha256",
+          "display": "d9848d9e0615acc52626f144529a69147b341c9d662ba30775f820417f1fd825",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 49,
+          "providers": [
+            {
+              "status": "matched",
+              "points": 60,
+              "signal": "23 độc hại, 0 nghi vấn",
+              "observed": "2026-12-18T07:27:21+00:00",
+              "indirect": false,
+              "http": 200,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 97,
+              "check_id": 205,
+              "fetched": "2026-12-19T08:46:24.525035+00:00",
+              "expires": "2026-12-20T08:46:24.525035+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 206,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 98,
+              "check_id": 207,
+              "fetched": "2026-12-19T08:46:26.459531+00:00",
+              "expires": "2026-12-19T09:46:26.459531+00:00"
+            }
+          ],
+          "assessment": {
+            "score": 60,
+            "confidence": 2,
+            "direct": 1,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [
+              [
+                "VirusTotal",
+                60,
+                "23 độc hại, 0 nghi vấn"
+              ]
+            ],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-028",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 100,
+      "assessment": {
+        "score": null,
+        "confidence": 0,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [],
+        "uncertain": false,
+        "state": "no_evidence",
+        "ties": []
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "sha256",
+          "display": "959c9e6338aa50748cec160f6c80c866dc440a009faf8c67bf2b868a24d5ef6c",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 50,
+          "providers": [
+            {
+              "status": "no_match",
+              "http": 404,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 99,
+              "check_id": 208,
+              "fetched": "2026-12-19T08:46:27.421200+00:00",
+              "expires": "2026-12-19T09:46:27.421200+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 209,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 100,
+              "check_id": 210,
+              "fetched": "2026-12-19T08:46:28.111664+00:00",
+              "expires": "2026-12-19T09:46:28.111664+00:00"
+            }
+          ],
+          "assessment": {
+            "score": null,
+            "confidence": 0,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-029",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 101,
+      "assessment": {
+        "score": null,
+        "confidence": 0,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [],
+        "uncertain": false,
+        "state": "no_evidence",
+        "ties": []
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "sha256",
+          "display": "d16507495078941d106e4de52606bf573548e2b2125ee35d21b4b639b1001219",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 51,
+          "providers": [
+            {
+              "status": "no_match",
+              "http": 404,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 101,
+              "check_id": 211,
+              "fetched": "2026-12-19T08:47:18.722519+00:00",
+              "expires": "2026-12-19T09:47:18.722519+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 212,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 102,
+              "check_id": 213,
+              "fetched": "2026-12-19T08:47:19.633326+00:00",
+              "expires": "2026-12-19T09:47:19.633326+00:00"
+            }
+          ],
+          "assessment": {
+            "score": null,
+            "confidence": 0,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "M-030",
+      "level": null,
+      "synthetic": false,
+      "evidence_ids": [],
+      "rule_title": "Tra cứu thủ công",
+      "user_ref": null,
+      "host_ref": null,
+      "score_id": 102,
+      "assessment": {
+        "score": null,
+        "confidence": 0,
+        "direct": 0,
+        "coverage": [
+          2,
+          2
+        ],
+        "reasons": [],
+        "uncertain": false,
+        "state": "no_evidence",
+        "ties": []
+      },
+      "suggested_priority": null,
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "sha256",
+          "display": "fe60afdda38902c1499b3c872f492c796f380d9bde2fadb28315e3d3c35be8c5",
+          "scope": "unclassified",
+          "handling": "eligible",
+          "reason": "review_required",
+          "indicator_id": 52,
+          "providers": [
+            {
+              "status": "no_match",
+              "http": 404,
+              "provider": "VirusTotal",
+              "cache": false,
+              "evidence_ref": 103,
+              "check_id": 214,
+              "fetched": "2026-12-19T08:47:21.758272+00:00",
+              "expires": "2026-12-19T09:47:21.758272+00:00"
+            },
+            {
+              "status": "not_applicable",
+              "provider": "AbuseIPDB",
+              "cache": false,
+              "evidence_ref": null,
+              "check_id": 215,
+              "fetched": null,
+              "expires": null
+            },
+            {
+              "status": "no_match",
+              "http": 200,
+              "provider": "ThreatFox",
+              "cache": false,
+              "evidence_ref": 104,
+              "check_id": 216,
+              "fetched": "2026-12-19T08:47:22.626894+00:00",
+              "expires": "2026-12-19T09:47:22.626894+00:00"
+            }
+          ],
+          "assessment": {
+            "score": null,
+            "confidence": 0,
+            "direct": 0,
+            "coverage": [
+              2,
+              2
+            ],
+            "reasons": [],
+            "uncertain": false
+          }
+        }
+      ],
+      "reviews": []
+    }
+  ],
+  "count": 30,
+  "scope": "all"
+}

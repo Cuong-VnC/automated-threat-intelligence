@@ -1,0 +1,151 @@
+﻿id,kind,label,source,score,priority,result,flags,ui,batch,fingerprint,VirusTotal_status,VirusTotal_http,VirusTotal_points,VirusTotal_stale,VirusTotal_checks,AbuseIPDB_status,AbuseIPDB_http,AbuseIPDB_points,AbuseIPDB_stale,AbuseIPDB_checks,ThreatFox_status,ThreatFox_http,ThreatFox_points,ThreatFox_stale,ThreatFox_checks
+D001,ipv4,1,Blocklist.de,30,medium,FN,0,33,11a1aa,236b7a0baa34a9e1318ee72037e6777b41bf2451217d7d5f87061dc8dee83eff,matched,200,0,False,16,matched,200,30,False,10,,,,,
+D002,ipv4,1,Blocklist.de,95,critical,TP,10,63,11a1aa,80b1a57d0e78fe6994da59c445a59c39a61160685904e3642cc5aa37b3d83bd4,matched,200,45,False,16,matched,200,50,False,10,,,,,
+D003,ipv4,1,Blocklist.de,50,high,TP,2,39,11a1aa,b5059fd85043fc40b93c68288c94d8fe1a2805e2fc89f3ff078ad1e9bd5f07ce,matched,200,20,False,16,matched,200,30,False,10,,,,,
+D004,ipv4,1,Blocklist.de,100,critical,TP,15,78,11a1aa,4e3bb5a70b83bdf8955f9fea7310ae4ed442a5e51ac81f5349b7c28b48a12f50,matched,200,60,False,16,matched,200,50,False,10,,,,,
+D005,ipv4,1,Blocklist.de,10,,FN,1,36,11a1aa,aacc843307bbc38a7f6f912b513283548168559b77f78e48c8b26aa59f6e298d,matched,200,10,False,16,matched,200,0,False,10,,,,,
+D006,ipv4,1,Blocklist.de,30,medium,FN,4,45,11a1aa,6b2aa74093c72adb3dd50c26116a778474b0d512382bc5503b765f1b5ddfdb17,matched,200,20,False,16,matched,200,10,False,10,,,,,
+D007,ipv4,1,Blocklist.de,10,,FN,2,37,11a1aa,efb01cd0dbdd703f521bf1ff0c655b5f55a179c3d37c378bc723c008b3f139df,matched,200,10,False,16,matched,200,0,False,10,,,,,
+D008,ipv4,1,Blocklist.de,95,critical,TP,6,51,11a1aa,f75e4e8d42aa436705c1414a7fd2830ac1b47cbad6837bcc09f4aa65fcf94fd1,matched,200,45,False,16,matched,200,50,False,10,,,,,
+D009,ipv4,1,Blocklist.de,45,medium,FN,7,54,11a1aa,99dbf25a491b1d370adbf083d192493a9bfd7761b99804a125a1868f57150bae,matched,200,45,False,16,matched,200,,True,10,,,,,
+D010,ipv4,1,Blocklist.de,100,critical,TP,16,81,11a1aa,9158d685e4203845fea35e7733638a238da4a1d297e61767aeccf9f7994526df,matched,200,60,False,16,matched,200,50,False,10,,,,,
+D011,ipv4,1,Blocklist.de,20,,FN,5,48,11a1aa,a9b598712571d78037d63be281273742542ca95f2a6673accaf6b75324b13bac,matched,200,20,False,16,matched,200,,True,10,,,,,
+D012,ipv4,1,Blocklist.de,20,,FN,3,42,11a1aa,08aa152a0c045cb149420b0372bcb0080cfa5bd4c96fde506be83d23e40feed7,matched,200,20,False,16,matched,200,,True,10,,,,,
+D013,ipv4,1,Blocklist.de,95,critical,TP,6,51,11a1aa,8d746fbbb138ce3a2554d585892654b2d219df88c7b0922301f0ee41ad31e042,matched,200,45,False,16,matched,200,50,False,10,,,,,
+D014,ipv4,1,Blocklist.de,95,critical,TP,14,75,11a1aa,e28816fe3e2c950f550a2e10f1024e85dc2ff8aa90df1beab7b6a42f8ab07fb7,matched,200,45,False,16,matched,200,50,False,10,,,,,
+D015,ipv4,1,Blocklist.de,30,medium,FN,3,42,11a1aa,74b512c886abd27e0fad4b26badac141bcb31dfb545abcdb62055b61a3139172,matched,200,20,False,16,matched,200,10,False,10,,,,,
+D031,md5,0,PyPI/packaging/22.0,,,TN,0,28,273d7c,0b992ece37152821e9540e137c1880a8b4c3fa4baaa68c64ccfbe6ba80d245cd,matched,200,,True,17,,,,,,no_match,200,,False,2
+D032,url,1,OpenPhish,60,high,TP,21,87,759b3f,650decb22e1896edcf42260ef98a8daa5989513cb005b45abaacfaa89425a1e2,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D033,ipv4,0,GitHub Meta,0,,TN,0,31,11a1aa,3484f5d33d90e077caf1f08842dd4f2d02e2765b25e78ec43e9363b6905e0dfb,matched,200,0,False,16,matched,200,0,False,10,,,,,
+D034,sha256,1,Bitdefender/2026_08-silkparasite-iocs.csv,60,high,TP,43,159,739341,4296eea12cbb9bfd571e0cebc9e9af1e3a7ac86f25d4b64c85e240ef12736b7c,matched,200,60,False,17,,,,,,no_match,200,,False,2
+D035,md5,1,Bitdefender/2026_12-nemesiis-iocs.csv,60,high,TP,43,159,b0ce3e,f4810204efc92787d4c4509b234bb93ce9c33121bf8cc49b93477d70ce679575,matched,200,60,False,17,,,,,,no_match,200,,False,2
+D036,md5,0,PyPI/idna/3.16,,,TN,0,28,273d7c,86ebe59f35a13237d0f731f9ba523ddd20ac5456654587f3284364407284c95a,matched,200,,True,17,,,,,,no_match,200,,False,2
+D037,md5,0,PyPI/urllib3/2.2.2,,,TN,0,28,273d7c,04104e50a7b2fb2a162c1f8f83a7c4b89f4eef7d83d8e4c75e6453ac56908023,matched,200,,True,17,,,,,,no_match,200,,False,2
+D038,url,1,OpenPhish,60,high,TP,16,72,759b3f,98e5356d767dc731671b6cd1b1e6b0671aceb241f49537764a443465c2594783,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D039,md5,1,Bitdefender/2026_12-nemesiis-iocs.csv,60,high,TP,42,156,273d7c,fd8d7685420751d14994f370e73c219e509a006e9255192b5c1a8f6778f9aed4,matched,200,60,False,17,,,,,,no_match,200,,False,2
+D040,ipv4,0,GitHub Meta,0,,TN,0,30,11a1aa,16f7ded8aebc21266c35ca0c36bc88b037a55c14e55ccb12e5604f96289fe4f4,matched,200,0,False,16,matched,200,0,False,10,,,,,
+D041,domain,1,OpenPhish,60,high,TP,19,78,be3a05,054e9bcb88b978b36a0d29f489f5b84500f965290e9e94f5c1c728e22491a867,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D042,sha256,1,Bitdefender/2026_08-silkparasite-iocs.csv,,,FN,0,14,739341,ea04ebc07359c6f06fca8ac754cb08208ee8b3362d651afa37b10ddaa52ff21a,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D043,sha256,0,PyPI/pip/26.1,,,TN,0,28,739341,d2a66d4b7b400f12be7dca47b96ab83e862b556e945197d350c1324be7d3b5ce,matched,200,,True,17,,,,,,no_match,200,,False,2
+D044,md5,0,PyPI/urllib3/2.6.3,,,TN,0,28,273d7c,af433aa3a51c726cb5a5ad7f1647ba3167fcc2fdc03428f5bfba66a2c1de6042,matched,200,,True,17,,,,,,no_match,200,,False,2
+D045,url,1,OpenPhish,60,high,TP,15,69,759b3f,6eaa98c253bff350d720d9140c09fcef65bb1216333ebcc427467d7b727ab6cf,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D046,sha256,0,PyPI/urllib3/1.26.18,,,TN,0,28,739341,d245b91220569b1c76ceb44a09cb00bcd67cd3b7ec5d724f5a35730a4681fc7c,matched,200,,True,17,,,,,,no_match,200,,False,2
+D047,domain,1,OpenPhish,60,high,TP,15,68,be3a05,d3f541885b872c60a64d293acd5cdf90c65c82867cc2de84b9227a1eee32b2d4,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D048,url,1,OpenPhish,60,high,TP,15,69,759b3f,d9a780564ef1c93a98e5c60eb99fe8b9bcb44caaa441ddeb7cde21ca289504dc,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D049,md5,1,Bitdefender/2026_08-silkparasite-iocs.csv,60,high,TP,52,186,273d7c,6fd3b250d7b6f59cd32b78d8aff8c2c83abeb8203778e04877f8bfb5ac6306ad,matched,200,60,False,17,,,,,,no_match,200,,False,2
+D050,md5,0,PyPI/certifi/2022.5.18.1,,,TN,0,28,273d7c,a29313b8a978da924715b42be8c34dd611d129f7138221617a56e72c14ce659e,matched,200,,True,17,,,,,,no_match,200,,False,2
+D051,md5,0,PyPI/certifi/2025.8.3,,,TN,0,28,273d7c,8c8d8957f51a1c5fa37b365e3f0993a93bf3797f3b9cfc4e1da08694adae7f51,matched,200,,True,17,,,,,,no_match,200,,False,2
+D052,md5,1,Bitdefender/2026_11-eggstreme-iocs.csv,,,FN,0,14,273d7c,304296d1803660dc0fd588d9bd4ed24dfea21cd173f70909b15e1b87aab199bb,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D053,url,1,OpenPhish,60,high,TP,18,78,759b3f,ca8dd0300721ec38c7eb79a24a7a084d279c00073ed3f8850f3db2c3640ace79,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D054,md5,0,PyPI/packaging/26.0rc1,,,TN,0,28,273d7c,15435430e6626cf75b23b236d65dc0dcfeeb96de8457bc4822b4f81b8a891cd9,matched,200,,True,17,,,,,,no_match,200,,False,2
+D055,url,1,OpenPhish,60,high,TP,15,69,759b3f,3a0fff3ffb5e2abc3b2b8a8d6fcb4e344f7763f66e254b1cf53f980580983591,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D056,url,1,OpenPhish,60,high,TP,14,66,759b3f,06aae89218f1dee740dd2024b2b0c2f69ddd0ee9207a924a6a4088d051b79df1,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D057,domain,1,OpenPhish,60,high,TP,13,63,be3a05,ddf81a047f1ebb15273ed24204b25d45a4233295e42c15c78938f493546a6aa0,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D058,sha256,1,Bitdefender/2026_08-silkparasite-iocs.csv,,,FN,0,14,739341,89237e9703592b5d90b1513ff1f32bd4dda42e303e3004144c89ce1838cc377a,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D059,md5,1,Bitdefender/2026_11-eggstreme-iocs.csv,60,high,TP,40,150,273d7c,d805042332ac9b1843910910b16b593404be6005dd5e569b9ece64af77d7395b,matched,200,60,False,17,,,,,,no_match,200,,False,2
+D060,url,1,OpenPhish,45,medium,FN,6,42,759b3f,c54e5540f5b898ac5d6318ff82b47f68968e892135599fb9bcbc37cc06dc5f44,matched,200,45,False,16,,,,,,no_match,200,,False,2
+D061,md5,0,PyPI/pip/23.1.2,,,TN,0,28,273d7c,7c0d330777c29d5c61b142a07351c4414448cc797235160d355bb77a50287e21,matched,200,,True,17,,,,,,no_match,200,,False,2
+D062,domain,1,OpenPhish,60,high,TP,15,69,be3a05,bf2fdea6162d8c9b69040a8dae0f4f9399560af56572fdaa88639a0dda3c4a8b,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D063,domain,0,Public project,0,,TN,0,23,be3a05,cf66d0555675319394f4cb465450f3a8df74532b6a0a4bb161ecc272fcfac37f,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D064,domain,0,Public project,0,,TN,0,24,be3a05,29db22861528c5683bc24606caa5e565e25158e6fcf43d5a68a89bc28e5e62ca,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D065,md5,1,Bitdefender/2026_08-silkparasite-iocs.csv,,,FN,0,14,273d7c,b3fadc9d4442c79137c7bd7a9a9805758aad16e19db1036a72eedfc0688f7d14,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D066,md5,0,PyPI/requests/2.31.0,,,TN,0,28,273d7c,bb3090fa9549ea1fc7222795a19ae7a9a450c1b3e88d09bfc4fdc12a3d8e2c4d,matched,200,,True,17,,,,,,no_match,200,,False,2
+D067,url,1,OpenPhish,60,high,TP,17,75,759b3f,c4e100a6fda58055471a0421ec3d587ac961ec7156b0f204dd530b6c799149da,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D068,domain,1,OpenPhish,60,high,TP,15,69,be3a05,f5be20bd714b7e0215fec935b3ba96df76897eeccb9cea0de97041308451ddf9,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D069,domain,1,OpenPhish,60,high,TP,23,92,be3a05,f0378606d9b8d16e063d9ab406dece0547d15b0f256457003f7298c72d5cbdc1,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D070,md5,1,Bitdefender/2026_11-eggstreme-iocs.csv,,,FN,0,14,273d7c,6cdfdce9faaecc2e6088378c08c232f6b139e59f10bce8f43ab591c4ba389b91,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D071,md5,0,PyPI/certifi/2025.1.31,,,TN,0,28,273d7c,6e4db00a81ff0635809cd244bf5e989ba343fb1ec64b5dd0f258d7e5da437b4a,matched,200,,True,17,,,,,,no_match,200,,False,2
+D072,url,1,OpenPhish,60,high,TP,19,81,759b3f,5786337df14bf0316550474acbc1ac3a6f3be640d07d624ed295840f83419e1c,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D073,domain,1,OpenPhish,60,high,TP,15,69,be3a05,cd6df9cf8d666ee4f2389d76a0775b2b5f613050468612666ff92791e0d491ce,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D074,md5,0,PyPI/pip/26.2,,,TN,0,28,273d7c,e26018c7c92359deb47200a5f6e74357efbbaea11d76e74daf53cad9a8f5b152,matched,200,,True,17,,,,,,no_match,200,,False,2
+D075,sha256,0,PyPI/urllib3/2.2.0,,,TN,0,28,739341,35b9f51e3d2a327ccb2a99ba079bd3df7e5393966b1da645bdff118b676f4227,matched,200,,True,17,,,,,,no_match,200,,False,2
+D076,url,1,OpenPhish,45,medium,FN,6,42,759b3f,b2d8b28c3f8499392418a7f2e346f63bb9e62543c5e1c4432de8f10f40772386,matched,200,45,False,16,,,,,,no_match,200,,False,2
+D077,url,1,OpenPhish,60,high,TP,19,81,759b3f,8f19e335e315e2d63fdb80d67b5cdff2ede39531f2ae46f5d6b221bdbd447ac1,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D078,ipv4,0,GitHub Meta,0,,TN,0,31,11a1aa,5b4c01a8f3032c3ae2caee1ab5fa5d218efb77b370da87f10d65af710965a280,matched,200,0,False,16,matched,200,0,False,10,,,,,
+D079,md5,1,Bitdefender/2026_08-silkparasite-iocs.csv,60,high,TP,32,126,273d7c,b7c694a3f439facae36406e33e8f1378e52a208617b1d13abac9c0855f870e0b,matched,200,60,False,17,,,,,,no_match,200,,False,2
+D080,md5,0,PyPI/urllib3/2.0.4,,,TN,0,28,273d7c,62e293b6f4277cf61b5090e747cf43014d2498e3d0e9c7efa053355606e45d1b,matched,200,,True,17,,,,,,no_match,200,,False,2
+D081,url,1,OpenPhish,60,high,TP,23,93,759b3f,bb5c186b1205ea5ab091a20053e763b719f705ab89f7807bccc3157b6be833fa,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D082,md5,1,Bitdefender/2026_08-silkparasite-iocs.csv,60,high,TP,29,117,273d7c,048690618eb953246785c34321c282805deb4c7f3cc5ff3a50cb9f8eb1ef4ca5,matched,200,60,False,17,,,,,,no_match,200,,False,2
+D083,md5,1,Bitdefender/2026_08-silkparasite-iocs.csv,,,FN,0,14,273d7c,78a9b526835c129a0974c310218ee56845c1e245481d4c25eba95f932b9639b3,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D084,url,1,OpenPhish,45,medium,FN,4,36,759b3f,421d99d993d36b1f4788afd9714397b1bcd233e9cd31a34cc1213b44b2d92c95,matched,200,45,False,16,,,,,,no_match,200,,False,2
+D085,sha256,1,Bitdefender/2026_11-3am-iocs.csv,60,high,TP,65,225,649630,2bdb34dc503cbe275f56651c00d5a76be372fb0d56b949f0e668c8d48941b51e,matched,200,60,False,17,,,,,,no_match,200,,False,2
+D086,md5,0,PyPI/packaging/26.2,,,TN,0,28,273d7c,ebc0e385a1c6e6c9b1a121ebb7d69805d3a8ba283385aee69e92de959344110a,matched,200,,True,17,,,,,,no_match,200,,False,2
+D087,sha256,1,Bitdefender/2026_08-silkparasite-iocs.csv,,,FN,0,14,739341,53b34da4a05c8797b0820a6775c00041f93942ff1124913650430f94b0220f43,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D088,ipv4,0,GitHub Meta,,,TN,0,33,11a1aa,796f4ceccc98863adcc551a9ba50c767648c4fbcdde7c53d442894fb4592cace,matched,200,,True,16,matched,200,,True,10,,,,,
+D089,sha256,0,PyPI/idna/3.17,,,TN,0,28,739341,c0c05cd6fb032ae2cb5497e2d1ec4062545d53cbac6284b7d45553cb44c0d614,matched,200,,True,17,,,,,,no_match,200,,False,2
+D090,md5,0,PyPI/packaging/26.0,0,,TN,0,28,273d7c,145e024efabc860f442b3e4689bbfdc7431f38a5e0af94d124cbcef6ae5d6439,matched,200,0,False,17,,,,,,no_match,200,,False,2
+D091,url,0,Public website,0,,TN,0,24,759b3f,87ff62577aee056f7f9ac713a444b1d9cd2f88ba39074ec61e1a08434a8d4f9d,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D092,sha256,0,PyPI/urllib3/2.6.2,,,TN,0,28,739341,c1edda1e8b3572627347c0e87ef3ef76d2940052dd504388709dc7673bc58b54,matched,200,,True,17,,,,,,no_match,200,,False,2
+D093,domain,1,OpenPhish,60,high,TP,14,66,be3a05,6c140902438cb47c8c26ed70dfa45ed3015eef182d3aa92dd9852abdf1b92735,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D094,md5,1,Bitdefender/2026_08-silkparasite-iocs.csv,60,high,TP,43,159,273d7c,930524e2a720163873f3bb2022438a39f81acf3390a8a1d63dee6c0fc89e87a9,matched,200,60,False,17,,,,,,no_match,200,,False,2
+D095,domain,1,OpenPhish,60,high,TP,14,66,be3a05,dcd6d5c21f380edbf3c86c0d4d5b86452baf30f2c869081688b2e80cd8833b89,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D096,md5,0,PyPI/urllib3/1.26.10,,,TN,0,28,273d7c,db0934e968c8667612b1c112118a838541bc3eb5a6e027e24b8101a637e3bc66,matched,200,,True,17,,,,,,no_match,200,,False,2
+D097,md5,1,Bitdefender/2026_11-eggstreme-iocs.csv,,,FN,0,14,273d7c,ed11e9454d2d16e91ac77bdb0a98cb93f016f43740a4b13ef72b45f125fe1f96,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D098,url,0,Public website,0,,TN,0,24,759b3f,b777e848cb190a698771c301f72eccd47b8746ab39a0740bd7dcf086226223ec,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D099,url,1,OpenPhish,60,high,TP,14,66,759b3f,efe5c0f263f075f3143a56e3d7739c846c8f08c46b65549a1b7087ae13f24fbc,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D100,md5,1,Bitdefender/2026_11-eggstreme-iocs.csv,,,FN,0,14,273d7c,db45147b7765615d13a94fc9fd1516ebf2d2173f138df4804844be657f05670a,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D101,md5,1,Bitdefender/2026_11-eggstreme-iocs.csv,,,FN,0,14,273d7c,770b9ad9fafcb3f664a082b1c5295fc2ac08dda4fee5347cea56b6693f6c6134,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D102,sha256,0,PyPI/idna/3.12,,,TN,0,28,739341,5f8b3cdcb716536f0eeb9f7800b90b4b6ddedacf24712485faba56180f0d06c7,matched,200,,True,17,,,,,,no_match,200,,False,2
+D103,sha256,0,PyPI/packaging/23.2,,,TN,0,28,739341,535448e558cc5b878755705322feda312ec872165378115d29db046ee3c0e0e8,matched,200,,True,17,,,,,,no_match,200,,False,2
+D108,domain,0,Public project,0,,TN,0,23,be3a05,e5cba4b663390df8b91b254bd80eb5cb550dac9c13bb353be765bda2fa7c38fc,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D109,url,0,Public website,0,,TN,0,24,759b3f,4300b693f50b4891794292f358a9ad63b22fda646e7df7122f880acf592431de,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D111,sha256,0,PyPI/idna/3.21,0,,TN,0,28,739341,63553eb76c849329c757bea17fa4c9d4d17bd730e9c90021fa51194c94e0f7dc,matched,200,0,False,17,,,,,,no_match,200,,False,2
+D114,sha256,0,PyPI/idna/3.22,0,,TN,0,28,739341,e2c570aef2982b0894d2acd660c3142073baa388567dd6053ccf01ed4c238eda,matched,200,0,False,17,,,,,,no_match,200,,False,2
+D116,sha256,0,PyPI/packaging/26.0rc2,,,TN,0,28,739341,82b6359cdb6d2971662d0c986662adb884f689a275e0445a2743be7318725249,matched,200,,True,17,,,,,,no_match,200,,False,2
+D118,sha256,0,PyPI/urllib3/2.7.0,,,TN,0,28,739341,bf99fe4e2aa472863a7c4d7b8c8fbc25c4cd5e9fa28ec018d488f91c55113edb,matched,200,,True,17,,,,,,no_match,200,,False,2
+D120,ipv4,0,GitHub Meta,70,high,FP,2,39,11a1aa,8c29da87d7c382e27c7994bc7571b82ce1947e6ce33e3d64c6a44160ba7febb8,matched,200,20,False,16,matched,200,50,False,10,,,,,
+D124,ipv4,0,GitHub Meta,0,,TN,0,31,11a1aa,e0b6960257a29c3dadadf6d4bd4f1b25957e04883569421749c982d49e8baee9,matched,200,0,False,16,matched,200,0,False,10,,,,,
+D128,domain,1,OpenPhish,60,high,TP,17,75,be3a05,1b7fa58060aed9d98c84337cf73a0717dd9cff5594e428d7132952bed20f53c3,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D129,domain,1,OpenPhish,60,high,TP,12,60,be3a05,149b6008a2abdf0f8ad8988816df6baf0ba3311bb013f882b34b2495c5e874ca,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D130,domain,1,OpenPhish,60,high,TP,17,74,be3a05,bf2931977046b0b136242f8455b10f083af0334e03a1216e06686460b9cb9940,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D131,url,0,Public website,,,TN,0,24,759b3f,8c8bae61414c41d68682393153d4848e9a7507e4a915a472a6e916dca8ff4d7d,matched,200,,True,16,,,,,,no_match,200,,False,2
+D133,sha256,1,Bitdefender/2026_12-pendlock-iocs.csv,,,FN,0,14,739341,c5ac6717de595dd7b839f87ed232c34b95c9be7eadaea9bcc131b0b3b9f02e46,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D134,sha256,0,PyPI/certifi/2023.5.7,,,TN,0,28,739341,577334809529a96584e2d29007cc96a21d693fddefac8d45d212dc46c6720dc5,matched,200,,True,17,,,,,,no_match,200,,False,2
+D136,sha256,0,PyPI/requests/2.32.2,,,TN,0,28,739341,2d0bb2c7394d3c56ad355eff79ff673a47edaa35fba9806c2f8b07d90f0a26f3,matched,200,,True,17,,,,,,no_match,200,,False,2
+D139,domain,1,OpenPhish,60,high,TP,12,60,be3a05,9920e80a4901c154adbd91694c638b33a001675d4c6078d497135b839af9de5d,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D140,domain,1,OpenPhish,60,high,TP,16,72,be3a05,569b60115c1e86e8d9d34fd08ff5d9290ea48c82b43728882bd059a1730cffcc,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D142,sha256,0,PyPI/urllib3/2.0.6,,,TN,0,28,739341,43da60cbe4e2d4335a070e0bc3c23d44d0ecf1c684b49c40f2c90b87dc909124,matched,200,,True,17,,,,,,no_match,200,,False,2
+D143,sha256,1,Bitdefender/2026_11-3am-iocs.csv,,,FN,0,14,739341,57da6f5cbce4da76adc7948756fe705b810b24e8bb5c71e401e6621c6f381ef9,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D144,domain,1,OpenPhish,60,high,TP,16,72,be3a05,299ceb4f4fb209b07efe6df59f8aac706d7676a31f0a3abf724950f8b498f0ed,matched,200,60,False,16,,,,,,no_match,200,,False,2
+D145,domain,0,Public project,0,,TN,0,23,be3a05,0630acc1a365ff5ff88fa46ea4464e4fad49c04f054b218da2cd88c57d022097,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D146,sha256,1,Bitdefender/2026_08-silkparasite-iocs.csv,,,FN,0,14,739341,78cfc7249c36e14d06293b6f37327a0eb5a11c29bf6fa23fc50faccb1c69ac47,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D147,ipv4,0,GitHub Meta,30,medium,TN,0,33,11a1aa,f4631b8490aa4751272059b0c3b36eefcef41a336c6a5ecaf7b38850d0e91935,matched,200,0,False,16,matched,200,30,False,10,,,,,
+D149,ipv4,0,GitHub Meta,0,,TN,0,31,11a1aa,1f07257617805fdf11ae7a34b7155814cc031aefdb124adce529a1529cb96fd7,matched,200,0,False,16,matched,200,0,False,10,,,,,
+D150,md5,1,Bitdefender/2026_11-3am-iocs.csv,,,FN,0,14,273d7c,045911519be063d7812a41eb938c4ffbb80649ae1d937775ae83d7267da51dc7,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D153,sha256,0,PyPI/pip/23.1,,,TN,0,28,739341,daa17e05f6c8f16c34353967e7f08c549c345b6681d44191cc6a3ccc6dee6bdc,matched,200,,True,17,,,,,,no_match,200,,False,2
+D160,domain,0,Public project,0,,TN,0,23,be3a05,2774f6d93d0fa2be3428f6585403674ca9b85ca7355485116406e63713172926,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D162,ipv4,0,GitHub Meta,0,,TN,0,31,11a1aa,80347f07c0b83136ac38c10d3d84817e809f903049a53aa46bbf3a79236b1911,matched,200,0,False,16,matched,200,0,False,10,,,,,
+D176,url,0,Public website,0,,TN,0,24,759b3f,d402ebdce78089aa73e3f6986a2e33c417f4a974e7dc1a93fd3a886730157cf7,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D177,domain,0,Public project,0,,TN,0,23,be3a05,6eb1712226a1a75b7483dd34f10566719633b70208af399525160827b51ca7ac,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D179,url,0,Public website,0,,TN,0,24,759b3f,470991dfc66cfe5fec607708d3cd31bbded73d205cb1d5900121ef9e3e8a6c0d,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D181,ipv4,0,GitHub Meta,0,,TN,0,30,11a1aa,d6646cf2375f76153e2f68e365c2082bc65c7937202b60f5e8a5305665863f7e,matched,200,0,False,16,matched,200,0,False,10,,,,,
+D182,ipv4,0,GitHub Meta,0,,TN,0,30,11a1aa,ba0f7a72911883483c75fc33c441b86fc9631736a085203856e07dfe827a4e3e,matched,200,0,False,16,matched,200,0,False,10,,,,,
+D183,ipv4,0,GitHub Meta,0,,TN,0,30,11a1aa,0fea8eb70fca2c5de6acbd1a9f220c1b38282f48a98106579859b6c09989542b,matched,200,0,False,16,matched,200,0,False,10,,,,,
+D184,ipv4,0,GitHub Meta,0,,TN,0,30,11a1aa,a63caf5398d675722703b19a1de2b549b4a1df930129e5794113dafa9d68b8fb,matched,200,0,False,16,matched,200,0,False,10,,,,,
+D185,ipv4,0,GitHub Meta,30,medium,TN,2,39,11a1aa,bb4f5235acf8ba27c9d4346e81ce8299c3ed029b1799c9df6797209923746995,matched,200,20,False,16,matched,200,10,False,10,,,,,
+D187,ipv4,0,GitHub Meta,0,,TN,0,30,11a1aa,b93cf90d4a4c36699045abd95784824608fd712ea0fdb182c8a2bddf0ab477b8,matched,200,0,False,16,matched,200,0,False,10,,,,,
+D194,sha256,1,Bitdefender/2026_08-silkparasite-iocs.csv,,,FN,0,14,739341,b2b3ec1bba2058c19c8f66c58374da117b4f1ca89d861ada850b565aee542d67,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D200,domain,0,Public project,0,,TN,0,23,be3a05,b9e9eae79a2f9ce71a2abcb965513009193e7aab916e34ddaa1b3366edf5566a,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D204,url,0,Public website,0,,TN,0,24,759b3f,918ed6fc43f970c8d9a64c7625017eb34a91adbc441acbccc8668e255899f237,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D217,domain,0,Public project,0,,TN,0,24,be3a05,90e654304b2cefea341a61c85097eee6d66994b4f5aa280c5d32fe7d9679eefd,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D220,sha256,1,Bitdefender/2026_08-silkparasite-iocs.csv,60,high,TP,42,156,739341,370e527a2886bc5e5669dd28bbfb63e43f19dd6fae54e3a4c4df2f20d03a4a35,matched,200,60,False,17,,,,,,no_match,200,,False,2
+D224,url,0,Public website,20,,TN,1,27,759b3f,bda275985151550888224e96782e0a4795b5bd12f959884aa202e4f48a8aaebd,matched,200,20,False,16,,,,,,no_match,200,,False,2
+D236,domain,0,Public project,0,,TN,0,23,be3a05,26e2b114ac109e3a9d3ea1566f2747adce24637221a0e17fbfff1ba1499e5542,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D237,domain,0,Public project,0,,TN,0,24,be3a05,e01e04ec560fadf79cd5ffc0f15cfae5e700d6c6c7273e496684981ce3232a45,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D239,sha256,1,Bitdefender/2026_12-pendlock-iocs.csv,60,high,TP,45,165,739341,25b2efe34881d50cb73eb054c2f1f9ffc26a7e6e2d36e52da5e86ad396cf72a9,matched,200,60,False,17,,,,,,no_match,200,,False,2
+D240,sha256,1,Bitdefender/2026_08-silkparasite-iocs.csv,,,FN,0,14,739341,5121908e8b97e88f7ceb0c315d5c55535aabd440fd3626d0f7753bf3d742e522,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D241,domain,0,Public project,0,,TN,0,24,be3a05,3aa0e6295eef51378ca3860bba32d4be29f0a5097307a798cc6b491bc383339a,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D242,url,0,Public website,,,TN,0,24,759b3f,5c909ba94925a838d14b7b37880a99166d5a9bf80ac9ba02dde10eeb0165177b,matched,200,,True,16,,,,,,no_match,200,,False,2
+D243,domain,0,Public project,0,,TN,0,24,be3a05,0b7d90a99242cac7e6af27bd28f62d9f1a12c98c5421b4cb93ef8738c1e26d71,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D244,sha256,1,Bitdefender/2026_08-silkparasite-iocs.csv,,,FN,0,14,739341,b621169333a442cd7aa34395258487dc0eb8452f4e9d9beba9e934ad84a61210,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D245,url,0,Public website,0,,TN,0,24,759b3f,ae49ba17a3351a7d9211bc3376329af674e46c1023217e4298056e2cc886aeb4,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D246,url,0,Public website,0,,TN,0,24,759b3f,ba5815b16c1023fe00efe6565b55bf746a4fa486bc02fed147a2b791fcbd368a,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D247,sha256,1,Bitdefender/2026_12-pendlock-iocs.csv,60,high,TP,36,138,739341,5466dee4a3fa00b7ee517fde9d9ed74a09d3fc19f73b33d81051f72b7d62a595,matched,200,60,False,17,,,,,,no_match,200,,False,2
+D248,sha256,1,Bitdefender/2026_08-silkparasite-iocs.csv,,,FN,0,14,739341,d1fa144b147db1c39c62f45a8715258519dc4d97404b229ebeb9fe26d9313d6a,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D249,domain,0,Public project,0,,TN,0,23,be3a05,181f689ed6e076f7a3f894714ff5f91f4ab6dd87bb3fa90f8bc0cb56493f5926,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D250,url,0,Public website,0,,TN,0,24,759b3f,8ca9dfb3f657b204113bd92e0c7ed2ff3a3ea821049937a9215d2a46597f924a,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D251,domain,0,Public project,0,,TN,0,23,be3a05,c1f14283a37685cd1dbae0fd4cc3484773f2ca46052989b15624372a0223dc04,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D252,url,0,Public website,0,,TN,0,24,759b3f,c401af41724fed3ffde56fda9efbebe159be505328168149d13a61387da67db1,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D255,url,0,Public website,,,TN,0,14,759b3f,a0855948d16b3af6ca667011e11725882aa550598bff683341d91082ee28d1b2,no_match,404,,False,0,,,,,,no_match,200,,False,2
+D256,url,0,Public website,0,,TN,0,24,759b3f,15679179ff391e432a7ca3c5fbbf4b2ae149e3fd3caf281e7aa76df35422a2db,matched,200,0,False,16,,,,,,no_match,200,,False,2
+D257,domain,0,Public project,0,,TN,0,24,be3a05,3d67884fa2715c853f9590808b3822808774030dd46cccbf6609b4cb5823f3e6,matched,200,0,False,16,,,,,,no_match,200,,False,2

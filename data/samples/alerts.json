@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "run_id": "portfolio-release-demo",
+  "generated_at": "2026-12-13T14:24:48.771206Z",
+  "sources": [
+    {
+      "source_id": "src-cec3f67de6320649c32259e6",
+      "file_name": "demo-events.json",
+      "sha256": "cec3f67de6320649c32259e6ecdde2948539393c8c14a00891fa5ac3d07ca98d",
+      "synthetic": true
+    }
+  ],
+  "alerts": [
+    {
+      "alert_id": "al-f0ee9aefe459a39c6cf32bdb",
+      "rule_id": "71ce3d7f-3862-42a2-b2f2-0ff10319b2db",
+      "rule_title": "Security Audit Log Cleared With Recorded Subject",
+      "level": "high",
+      "rule_status": "experimental",
+      "timestamp": "2026-01-12T09:00:01.1234567Z",
+      "host": "LAB-WIN01.example.invalid",
+      "user": "LAB\\analyst",
+      "event_id": 1102,
+      "evidence_ids": [
+        "ev-575eb0926f47b286b4c75938"
+      ],
+      "attack_techniques": [
+        "T1685.005"
+      ],
+      "iocs": [],
+      "disposition": "needs_review",
+      "synthetic": true
+    },
+    {
+      "alert_id": "al-f3d99c19e408807f5db142c6",
+      "rule_id": "efb7ec52-b5c3-4c2d-8bb4-4b748d413285",
+      "rule_title": "Hidden SYSTEM Scheduled Task With Tasklist Command",
+      "level": "medium",
+      "rule_status": "experimental",
+      "timestamp": "2026-01-12T09:00:02.1234567Z",
+      "host": "LAB-WIN01.example.invalid",
+      "user": "LAB\\analyst",
+      "event_id": 4698,
+      "evidence_ids": [
+        "ev-e6c5c37a7d865c77840a36a0"
+      ],
+      "attack_techniques": [
+        "T1053.005"
+      ],
+      "iocs": [
+        {
+          "type": "domain",
+          "value": "schemas.microsoft.com",
+          "scope": "unclassified"
+        },
+        {
+          "type": "url",
+          "value": "http://schemas.microsoft.com/windows/2004/02/mit/task",
+          "scope": "unclassified"
+        }
+      ],
+      "disposition": "needs_review",
+      "synthetic": true
+    },
+    {
+      "alert_id": "al-ed98366f6b6faf9fcaebd0b0",
+      "rule_id": "6203af57-2069-42ad-802f-b718b6f7abf5",
+      "rule_title": "User Account With Machine-Like Name And Users Primary Group",
+      "level": "medium",
+      "rule_status": "experimental",
+      "timestamp": "2026-01-12T09:00:04.1234567Z",
+      "host": "LAB-WIN01.example.invalid",
+      "user": "LAB\\analyst",
+      "event_id": 4720,
+      "evidence_ids": [
+        "ev-b7a147f34ba9c00d9f58796d"
+      ],
+      "attack_techniques": [
+        "T1136"
+      ],
+      "iocs": [],
+      "disposition": "needs_review",
+      "synthetic": true
+    },
+    {
+      "alert_id": "al-c95f3bd4369201c0e1f8863c",
+      "rule_id": "2094883a-4e48-43ad-b5d9-9a867391d59d",
+      "rule_title": "PowerShell Script Block References MiniDump And LSASS",
+      "level": "high",
+      "rule_status": "experimental",
+      "timestamp": "2026-01-12T09:00:05.1234567Z",
+      "host": "LAB-WIN01.example.invalid",
+      "user": "LAB\\analyst",
+      "event_id": 4104,
+      "evidence_ids": [
+        "ev-f6c52b94c07b6a886092b496"
+      ],
+      "attack_techniques": [
+        "T1059.001"
+      ],
+      "iocs": [
+        {
+          "type": "ipv4",
+          "value": "198.51.100.10",
+          "scope": "non_public"
+        }
+      ],
+      "disposition": "needs_review",
+      "synthetic": true
+    },
+    {
+      "alert_id": "al-06b1b21beb8d8614c39f1ee2",
+      "rule_id": "2ca59da4-c14c-4306-aa74-df7b438cfa37",
+      "rule_title": "PowerShell Execution Policy Registry Value Set To Permissive Mode",
+      "level": "medium",
+      "rule_status": "experimental",
+      "timestamp": "2026-01-12T09:00:06.1234567Z",
+      "host": "LAB-WIN01.example.invalid",
+      "user": null,
+      "event_id": 13,
+      "evidence_ids": [
+        "ev-918ea7ada63616154922ab44"
+      ],
+      "attack_techniques": [
+        "T1112"
+      ],
+      "iocs": [],
+      "disposition": "needs_review",
+      "synthetic": true
+    }
+  ]
+}

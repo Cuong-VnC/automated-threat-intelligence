@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.csv text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.md text eol=lf whitespace=-blank-at-eol
+docs/Project1-LICENSE.txt whitespace=-blank-at-eof

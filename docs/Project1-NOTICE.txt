@@ -1,0 +1,63 @@
+Windows Threat Hunting & Incident Investigation
+Copyright (C) 2026 Cuong-VnC and project contributors
+
+Original project contributions are licensed under GNU GPL version 3 only
+(SPDX: GPL-3.0-only). See LICENSE for the unmodified license text.
+This is an educational project. No endorsement by upstream projects
+or Microsoft is implied. Third-party rights and license terms are retained below.
+
+Chainsaw-derived mappings
+------------------------
+The following contain modified source mappings from WithSecure Chainsaw 2.18.1:
+  config/mappings/evtx.yml
+  config/mappings/json.yml
+Upstream: WithSecure Countercept and the Chainsaw contributors.
+Source: https://github.com/WithSecureOpenSource/chainsaw
+Revision: a9501263afe05c6ecc7bb9d04e492f9492dfadb4
+Original path: mappings/sigma-event-logs-all.yml
+License: GNU GPL v3; upstream text retained verbatim in config/chainsaw-LICENCE.txt.
+Local modifications, 2026-12-12 and 2026-12-13: scope the Security provider filter
+to admit Eventlog/1102, map TaskContent and additional MVP fields, and add a JSON
+input mapping with explicit timestamp/provider paths. These are modified mappings,
+not an unmodified upstream release. Local changes are available in source form.
+
+SigmaHQ baseline used in the guided investigation
+------------------------------------------------
+Title: Security Eventlog Cleared
+Rule ID: d99b79d2-0a6f-4f46-ad8b-260b6e17f982
+Author: Florian Roth (Nextron Systems)
+Source: https://github.com/SigmaHQ/sigma/blob/97a340da810a1dc0a0f937caf462c912a9923528/rules/windows/builtin/security/win_security_audit_log_cleared.yml
+License: Detection Rule License 1.1 (licenses/DRL-1.1.txt).
+Earlier screenshots/reports include the title, logic and results of this baseline.
+The upstream rule is downloaded by bootstrap, not vendored as a project-authored rule.
+The log-clear teaching exercise follows its documented 1102/provider branch; the
+scoped MVP implementation adds a recorded-subject constraint. These are known
+behaviors and teaching adaptations, not claims of original detection research.
+Preserve this upstream credit with the associated reports and screenshots.
+
+Public EVTX sample excerpts
+---------------------------
+Source: https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES
+Revision: 4ceed2f4706daf601c212a8f91c113dd85349a2c
+License: upstream GPL-3.0 text retained in licenses/EVTX-ATTACK-SAMPLES-GPL.txt.
+The case reports and retained Event Viewer/Chainsaw screenshots contain excerpts from these
+public logs. Full source URLs and hashes are in config/assets.lock.json. The raw
+EVTX files are downloaded separately and are excluded from this release. No private
+local benign capture, actual host/account identity or process inventory is included.
+
+Other third-party components
+----------------------------
+Hayabusa 4.5.2 is a separately downloaded supporting executable under RPL-1.5;
+its bundled detection rules retain their own licenses, including DRL-1.1.
+The executable and its rules are not included in this repository/release archive.
+Python dependencies retain their own licenses and are installed separately.
+The project's GPL notice does not relicense third-party tools, data, logos,
+Windows UI elements or trademarks. See docs/THIRD_PARTY.md for the inventory.
+
+Original synthetic demonstrations
+---------------------------------
+data/samples/demo-events.json is original inert synthetic data, not a copy of a
+public EVTX record. alerts.example.json is its actual generated example export.
+The retained dashboard screenshots show the local app with that synthetic input.
+Original contributions in these artifacts use the project GPL-3.0-only license;
+any visible third-party UI or marks remain with their respective owners.

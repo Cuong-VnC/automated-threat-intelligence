@@ -1,0 +1,301 @@
+﻿id,kind,fingerprint,source,label,provider,score,result,local_score,priority,VirusTotal,AbuseIPDB,ThreatFox
+D001,ipv4,236b7a0baa34a9e1318ee72037e6777b41bf2451217d7d5f87061dc8dee83eff,Blocklist.de,1,IPsum,30,FN,,medium,matched,matched,
+D002,ipv4,80b1a57d0e78fe6994da59c445a59c39a61160685904e3642cc5aa37b3d83bd4,Blocklist.de,1,IPsum,55,TP,55,high,,,
+D003,ipv4,b5059fd85043fc40b93c68288c94d8fe1a2805e2fc89f3ff078ad1e9bd5f07ce,Blocklist.de,1,IPsum,50,TP,,high,matched,matched,
+D004,ipv4,4e3bb5a70b83bdf8955f9fea7310ae4ed442a5e51ac81f5349b7c28b48a12f50,Blocklist.de,1,IPsum,55,TP,55,high,,,
+D005,ipv4,aacc843307bbc38a7f6f912b513283548168559b77f78e48c8b26aa59f6e298d,Blocklist.de,1,IPsum,10,FN,,,matched,matched,
+D006,ipv4,6b2aa74093c72adb3dd50c26116a778474b0d512382bc5503b765f1b5ddfdb17,Blocklist.de,1,IPsum,30,FN,,medium,matched,matched,
+D007,ipv4,efb01cd0dbdd703f521bf1ff0c655b5f55a179c3d37c378bc723c008b3f139df,Blocklist.de,1,IPsum,10,FN,,,matched,matched,
+D008,ipv4,f75e4e8d42aa436705c1414a7fd2830ac1b47cbad6837bcc09f4aa65fcf94fd1,Blocklist.de,1,IPsum,55,TP,55,high,,,
+D009,ipv4,99dbf25a491b1d370adbf083d192493a9bfd7761b99804a125a1868f57150bae,Blocklist.de,1,IPsum,45,FN,,medium,matched,matched,
+D010,ipv4,9158d685e4203845fea35e7733638a238da4a1d297e61767aeccf9f7994526df,Blocklist.de,1,IPsum,55,TP,55,high,,,
+D011,ipv4,a9b598712571d78037d63be281273742542ca95f2a6673accaf6b75324b13bac,Blocklist.de,1,IPsum,20,FN,,,matched,matched,
+D012,ipv4,08aa152a0c045cb149420b0372bcb0080cfa5bd4c96fde506be83d23e40feed7,Blocklist.de,1,IPsum,20,FN,,,matched,matched,
+D013,ipv4,8d746fbbb138ce3a2554d585892654b2d219df88c7b0922301f0ee41ad31e042,Blocklist.de,1,IPsum,55,TP,55,high,,,
+D014,ipv4,e28816fe3e2c950f550a2e10f1024e85dc2ff8aa90df1beab7b6a42f8ab07fb7,Blocklist.de,1,IPsum,95,TP,,critical,matched,matched,
+D015,ipv4,74b512c886abd27e0fad4b26badac141bcb31dfb545abcdb62055b61a3139172,Blocklist.de,1,IPsum,30,FN,,medium,matched,matched,
+D016,ipv4,9ca87e0bbabe6d238a8def7c62ef27540b3bb3af4eead2be8636891e1ded568f,Blocklist.de,1,IPsum,55,TP,55,high,,,
+D017,ipv4,e89e439f47d23a1f77797006e00b566653a2df1c76ee60790ef07c3353c7f30e,Blocklist.de,1,IPsum,20,FN,,,matched,matched,
+D018,ipv4,dc5febc8851eb306e8b0a41a1b3bb2b1ed59134e81e20f61c0d458f55fd34500,Blocklist.de,1,IPsum,55,TP,55,high,,,
+D019,ipv4,2aa4cd424f05acad2133d89098099ecbdfd12888a819278021e8deac6f7d47c9,Blocklist.de,1,IPsum,55,TP,55,high,,,
+D020,ipv4,6bcd281c9149f6bb8a7d6d0e3aceeb7445157b497c48eb729d05d2e7c142e185,Blocklist.de,1,IPsum,55,TP,55,high,,,
+D021,ipv4,906face8ab89ab8ab8308904bebb803202b04cc3385e14d3694943cdec3c2b41,Blocklist.de,1,IPsum,55,TP,55,high,,,
+D022,ipv4,01472a1a09e48184a856875658fb941007c21ec83682b20024f06e97d9c83651,Blocklist.de,1,IPsum,55,TP,55,high,,,
+D023,ipv4,8003c3401aa8979c7f4f6846d76eefa0377469cc4d64af9cc429e2db09a4e9e7,Blocklist.de,1,IPsum,45,FN,,medium,matched,matched,
+D024,ipv4,7b4ae6e76e24b9423269f1aeba8f14b8200e7837634ab245753ad8905c0b0554,Blocklist.de,1,IPsum,95,TP,,critical,matched,matched,
+D025,ipv4,caa1bb1462a2ae0f46eab8d0fb8f9f0322fb87fcc656a2abbd64a5fe1ffcd071,Blocklist.de,1,IPsum,55,TP,55,high,,,
+D026,ipv4,8ae51f744943542235c1b322486c48761ebc1a82f06fb5bc3df1e2ed2c364cca,Blocklist.de,1,IPsum,20,FN,,,matched,matched,
+D027,ipv4,0042137548ae9693231bbefcee23aba235abcd99ebda7b2f210f4645d6d03d6d,Blocklist.de,1,IPsum,55,TP,55,high,,,
+D028,ipv4,f153a590f3f8a0ee98f7fb2726971fab56a8446df1e8f73fd4deecb37797f5e2,Blocklist.de,1,IPsum,45,FN,,medium,matched,matched,
+D029,ipv4,4098149660aae69b36b63267e6be9f49cc65dd31130b0a4ae683be40252f416d,Blocklist.de,1,IPsum,20,FN,,,matched,matched,
+D030,ipv4,95db576836f3c2286c9cd7b3688dbdd01a4280570be8b3110d77784dd33e9951,Blocklist.de,1,IPsum,20,FN,,,matched,matched,
+D031,md5,0b992ece37152821e9540e137c1880a8b4c3fa4baaa68c64ccfbe6ba80d245cd,PyPI/packaging/22.0,0,Marcoux MD5,,TN,,,matched,,
+D032,url,650decb22e1896edcf42260ef98a8daa5989513cb005b45abaacfaa89425a1e2,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D033,ipv4,3484f5d33d90e077caf1f08842dd4f2d02e2765b25e78ec43e9363b6905e0dfb,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D034,sha256,4296eea12cbb9bfd571e0cebc9e9af1e3a7ac86f25d4b64c85e240ef12736b7c,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,60,TP,,high,matched,,
+D035,md5,f4810204efc92787d4c4509b234bb93ce9c33121bf8cc49b93477d70ce679575,Bitdefender/2026_12-nemesiis-iocs.csv,1,Marcoux MD5,60,TP,,high,matched,,
+D036,md5,86ebe59f35a13237d0f731f9ba523ddd20ac5456654587f3284364407284c95a,PyPI/idna/3.16,0,Marcoux MD5,,TN,,,matched,,
+D037,md5,04104e50a7b2fb2a162c1f8f83a7c4b89f4eef7d83d8e4c75e6453ac56908023,PyPI/urllib3/2.2.2,0,Marcoux MD5,,TN,,,matched,,
+D038,url,98e5356d767dc731671b6cd1b1e6b0671aceb241f49537764a443465c2594783,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D039,md5,fd8d7685420751d14994f370e73c219e509a006e9255192b5c1a8f6778f9aed4,Bitdefender/2026_12-nemesiis-iocs.csv,1,Marcoux MD5,60,TP,,high,matched,,
+D040,ipv4,16f7ded8aebc21266c35ca0c36bc88b037a55c14e55ccb12e5604f96289fe4f4,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D041,domain,054e9bcb88b978b36a0d29f489f5b84500f965290e9e94f5c1c728e22491a867,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D042,sha256,ea04ebc07359c6f06fca8ac754cb08208ee8b3362d651afa37b10ddaa52ff21a,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D043,sha256,d2a66d4b7b400f12be7dca47b96ab83e862b556e945197d350c1324be7d3b5ce,PyPI/pip/26.1,0,Marcoux SHA256,,TN,,,matched,,
+D044,md5,af433aa3a51c726cb5a5ad7f1647ba3167fcc2fdc03428f5bfba66a2c1de6042,PyPI/urllib3/2.6.3,0,Marcoux MD5,,TN,,,matched,,
+D045,url,6eaa98c253bff350d720d9140c09fcef65bb1216333ebcc427467d7b727ab6cf,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D046,sha256,d245b91220569b1c76ceb44a09cb00bcd67cd3b7ec5d724f5a35730a4681fc7c,PyPI/urllib3/1.26.18,0,Marcoux SHA256,,TN,,,matched,,
+D047,domain,d3f541885b872c60a64d293acd5cdf90c65c82867cc2de84b9227a1eee32b2d4,OpenPhish,1,PhishTank,45,FN,,medium,matched,,no_match
+D048,url,d9a780564ef1c93a98e5c60eb99fe8b9bcb44caaa441ddeb7cde21ca289504dc,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D049,md5,6fd3b250d7b6f59cd32b78d8aff8c2c83abeb8203778e04877f8bfb5ac6306ad,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,60,TP,,high,matched,,
+D050,md5,a29313b8a978da924715b42be8c34dd611d129f7138221617a56e72c14ce659e,PyPI/certifi/2022.5.18.1,0,Marcoux MD5,,TN,,,matched,,
+D051,md5,8c8d8957f51a1c5fa37b365e3f0993a93bf3797f3b9cfc4e1da08694adae7f51,PyPI/certifi/2025.8.3,0,Marcoux MD5,,TN,,,matched,,
+D052,md5,304296d1803660dc0fd588d9bd4ed24dfea21cd173f70909b15e1b87aab199bb,Bitdefender/2026_11-eggstreme-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D053,url,ca8dd0300721ec38c7eb79a24a7a084d279c00073ed3f8850f3db2c3640ace79,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D054,md5,15435430e6626cf75b23b236d65dc0dcfeeb96de8457bc4822b4f81b8a891cd9,PyPI/packaging/26.0rc1,0,Marcoux MD5,,TN,,,matched,,
+D055,url,3a0fff3ffb5e2abc3b2b8a8d6fcb4e344f7763f66e254b1cf53f980580983591,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D056,url,06aae89218f1dee740dd2024b2b0c2f69ddd0ee9207a924a6a4088d051b79df1,OpenPhish,1,PhishTank,45,FN,,medium,matched,,
+D057,domain,ddf81a047f1ebb15273ed24204b25d45a4233295e42c15c78938f493546a6aa0,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D058,sha256,89237e9703592b5d90b1513ff1f32bd4dda42e303e3004144c89ce1838cc377a,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D059,md5,d805042332ac9b1843910910b16b593404be6005dd5e569b9ece64af77d7395b,Bitdefender/2026_11-eggstreme-iocs.csv,1,Marcoux MD5,60,TP,,high,matched,,
+D060,url,c54e5540f5b898ac5d6318ff82b47f68968e892135599fb9bcbc37cc06dc5f44,OpenPhish,1,PhishTank,45,FN,,medium,matched,,
+D061,md5,7c0d330777c29d5c61b142a07351c4414448cc797235160d355bb77a50287e21,PyPI/pip/23.1.2,0,Marcoux MD5,,TN,,,matched,,
+D062,domain,bf2fdea6162d8c9b69040a8dae0f4f9399560af56572fdaa88639a0dda3c4a8b,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D063,domain,cf66d0555675319394f4cb465450f3a8df74532b6a0a4bb161ecc272fcfac37f,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D064,domain,29db22861528c5683bc24606caa5e565e25158e6fcf43d5a68a89bc28e5e62ca,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D065,md5,b3fadc9d4442c79137c7bd7a9a9805758aad16e19db1036a72eedfc0688f7d14,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D066,md5,bb3090fa9549ea1fc7222795a19ae7a9a450c1b3e88d09bfc4fdc12a3d8e2c4d,PyPI/requests/2.31.0,0,Marcoux MD5,,TN,,,matched,,
+D067,url,c4e100a6fda58055471a0421ec3d587ac961ec7156b0f204dd530b6c799149da,OpenPhish,1,PhishTank,45,FN,,medium,matched,,
+D068,domain,f5be20bd714b7e0215fec935b3ba96df76897eeccb9cea0de97041308451ddf9,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D069,domain,f0378606d9b8d16e063d9ab406dece0547d15b0f256457003f7298c72d5cbdc1,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D070,md5,6cdfdce9faaecc2e6088378c08c232f6b139e59f10bce8f43ab591c4ba389b91,Bitdefender/2026_11-eggstreme-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D071,md5,6e4db00a81ff0635809cd244bf5e989ba343fb1ec64b5dd0f258d7e5da437b4a,PyPI/certifi/2025.1.31,0,Marcoux MD5,,TN,,,matched,,
+D072,url,5786337df14bf0316550474acbc1ac3a6f3be640d07d624ed295840f83419e1c,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D073,domain,cd6df9cf8d666ee4f2389d76a0775b2b5f613050468612666ff92791e0d491ce,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D074,md5,e26018c7c92359deb47200a5f6e74357efbbaea11d76e74daf53cad9a8f5b152,PyPI/pip/26.2,0,Marcoux MD5,,TN,,,matched,,
+D075,sha256,35b9f51e3d2a327ccb2a99ba079bd3df7e5393966b1da645bdff118b676f4227,PyPI/urllib3/2.2.0,0,Marcoux SHA256,,TN,,,matched,,
+D076,url,b2d8b28c3f8499392418a7f2e346f63bb9e62543c5e1c4432de8f10f40772386,OpenPhish,1,PhishTank,45,FN,,medium,matched,,
+D077,url,8f19e335e315e2d63fdb80d67b5cdff2ede39531f2ae46f5d6b221bdbd447ac1,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D078,ipv4,5b4c01a8f3032c3ae2caee1ab5fa5d218efb77b370da87f10d65af710965a280,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D079,md5,b7c694a3f439facae36406e33e8f1378e52a208617b1d13abac9c0855f870e0b,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,60,TP,,high,matched,,
+D080,md5,62e293b6f4277cf61b5090e747cf43014d2498e3d0e9c7efa053355606e45d1b,PyPI/urllib3/2.0.4,0,Marcoux MD5,,TN,,,matched,,
+D081,url,bb5c186b1205ea5ab091a20053e763b719f705ab89f7807bccc3157b6be833fa,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D082,md5,048690618eb953246785c34321c282805deb4c7f3cc5ff3a50cb9f8eb1ef4ca5,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,60,TP,,high,matched,,
+D083,md5,78a9b526835c129a0974c310218ee56845c1e245481d4c25eba95f932b9639b3,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D084,url,421d99d993d36b1f4788afd9714397b1bcd233e9cd31a34cc1213b44b2d92c95,OpenPhish,1,PhishTank,45,FN,,medium,matched,,
+D085,sha256,2bdb34dc503cbe275f56651c00d5a76be372fb0d56b949f0e668c8d48941b51e,Bitdefender/2026_11-3am-iocs.csv,1,Marcoux SHA256,60,TP,60,high,,,
+D086,md5,ebc0e385a1c6e6c9b1a121ebb7d69805d3a8ba283385aee69e92de959344110a,PyPI/packaging/26.2,0,Marcoux MD5,,TN,,,matched,,
+D087,sha256,53b34da4a05c8797b0820a6775c00041f93942ff1124913650430f94b0220f43,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D088,ipv4,796f4ceccc98863adcc551a9ba50c767648c4fbcdde7c53d442894fb4592cace,GitHub Meta,0,IPsum,,TN,,,matched,matched,
+D089,sha256,c0c05cd6fb032ae2cb5497e2d1ec4062545d53cbac6284b7d45553cb44c0d614,PyPI/idna/3.17,0,Marcoux SHA256,,TN,,,matched,,
+D090,md5,145e024efabc860f442b3e4689bbfdc7431f38a5e0af94d124cbcef6ae5d6439,PyPI/packaging/26.0,0,Marcoux MD5,0,TN,,,matched,,
+D091,url,87ff62577aee056f7f9ac713a444b1d9cd2f88ba39074ec61e1a08434a8d4f9d,Public website,0,PhishTank,0,TN,,,matched,,
+D092,sha256,c1edda1e8b3572627347c0e87ef3ef76d2940052dd504388709dc7673bc58b54,PyPI/urllib3/2.6.2,0,Marcoux SHA256,,TN,,,matched,,
+D093,domain,6c140902438cb47c8c26ed70dfa45ed3015eef182d3aa92dd9852abdf1b92735,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D094,md5,930524e2a720163873f3bb2022438a39f81acf3390a8a1d63dee6c0fc89e87a9,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,60,TP,,high,matched,,
+D095,domain,dcd6d5c21f380edbf3c86c0d4d5b86452baf30f2c869081688b2e80cd8833b89,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D096,md5,db0934e968c8667612b1c112118a838541bc3eb5a6e027e24b8101a637e3bc66,PyPI/urllib3/1.26.10,0,Marcoux MD5,,TN,,,matched,,
+D097,md5,ed11e9454d2d16e91ac77bdb0a98cb93f016f43740a4b13ef72b45f125fe1f96,Bitdefender/2026_11-eggstreme-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D098,url,b777e848cb190a698771c301f72eccd47b8746ab39a0740bd7dcf086226223ec,Public website,0,PhishTank,0,TN,,,matched,,
+D099,url,efe5c0f263f075f3143a56e3d7739c846c8f08c46b65549a1b7087ae13f24fbc,OpenPhish,1,PhishTank,45,FN,,medium,matched,,
+D100,md5,db45147b7765615d13a94fc9fd1516ebf2d2173f138df4804844be657f05670a,Bitdefender/2026_11-eggstreme-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D101,md5,770b9ad9fafcb3f664a082b1c5295fc2ac08dda4fee5347cea56b6693f6c6134,Bitdefender/2026_11-eggstreme-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D102,sha256,5f8b3cdcb716536f0eeb9f7800b90b4b6ddedacf24712485faba56180f0d06c7,PyPI/idna/3.12,0,Marcoux SHA256,,TN,,,matched,,
+D103,sha256,535448e558cc5b878755705322feda312ec872165378115d29db046ee3c0e0e8,PyPI/packaging/23.2,0,Marcoux SHA256,,TN,,,matched,,
+D104,md5,f65c80daf8d0dde5d059e18facd39747c3c63d2d8f53f5526e04981e969c75df,PyPI/urllib3/1.26.14,0,Marcoux MD5,,TN,,,matched,,
+D105,url,89f7e8f0f607e5502037449ff2d6dcf325babdfaeef13108162109de1fde1168,OpenPhish,1,PhishTank,45,FN,,medium,matched,,
+D106,md5,2ce6d4352da0e1bdec225d49e33c2fb59c81044c0f809d8d9ba0aeee0fb9e0c2,PyPI/requests/2.34.0.dev1,0,Marcoux MD5,,TN,,,matched,,
+D107,url,751d7fa28df367edb5cdb58b4ab3bdf1cae3573b1bca48977e42f62fba1ed8fe,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D108,domain,e5cba4b663390df8b91b254bd80eb5cb550dac9c13bb353be765bda2fa7c38fc,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D109,url,4300b693f50b4891794292f358a9ad63b22fda646e7df7122f880acf592431de,Public website,0,PhishTank,0,TN,,,matched,,
+D110,md5,2f948c327096c0729207267d7c0d0d0f5aed6a91a45261cb227126ad6633e770,PyPI/urllib3/1.26.15,0,Marcoux MD5,,TN,,,matched,,
+D111,sha256,63553eb76c849329c757bea17fa4c9d4d17bd730e9c90021fa51194c94e0f7dc,PyPI/idna/3.21,0,Marcoux SHA256,0,TN,,,matched,,
+D112,md5,04361e576ee9eede307f4b9d9eb34409c3c7ea88a144345b396c8b65d1acb93f,PyPI/pip/22.3.1,0,Marcoux MD5,0,TN,,,matched,,
+D113,md5,c1102c3820102ebd6cf2fda70fdb5e4ac9443c7e2ac323ab1d5acd4d131da43d,PyPI/urllib3/2.5.0,0,Marcoux MD5,,TN,,,matched,,
+D114,sha256,e2c570aef2982b0894d2acd660c3142073baa388567dd6053ccf01ed4c238eda,PyPI/idna/3.22,0,Marcoux SHA256,0,TN,,,matched,,
+D115,url,e5c57e1fbcb5e9114b88bd4c4892bc243a9665f441fe845cb22e3e2bd1d01c0f,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D116,sha256,82b6359cdb6d2971662d0c986662adb884f689a275e0445a2743be7318725249,PyPI/packaging/26.0rc2,0,Marcoux SHA256,,TN,,,matched,,
+D117,url,8cdaa54337480d64b602f785b52cbd085418e28ed157c139d836939e095eb84d,OpenPhish,1,PhishTank,45,FN,,medium,matched,,
+D118,sha256,bf99fe4e2aa472863a7c4d7b8c8fbc25c4cd5e9fa28ec018d488f91c55113edb,PyPI/urllib3/2.7.0,0,Marcoux SHA256,,TN,,,matched,,
+D119,url,ab7d80ffd341204a574f5d443ba7750de5b936c333453b1caa477338186af636,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D120,ipv4,8c29da87d7c382e27c7994bc7571b82ce1947e6ce33e3d64c6a44160ba7febb8,GitHub Meta,0,IPsum,70,FP,,high,matched,matched,
+D121,url,64644c02c834d209875891f21b61051f511b5123ffcf2ce428c83daf96d6f3e0,OpenPhish,1,PhishTank,45,FN,,medium,matched,,
+D122,url,14e2452234c7fdd485b645f53c406d134b17f0937b6753b976822e63e33edbbe,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D123,url,50557cc13e1795cf5974d142097ec255ab25be2ccf879facc0f0a789b146c5fc,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D124,ipv4,e0b6960257a29c3dadadf6d4bd4f1b25957e04883569421749c982d49e8baee9,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D125,md5,e5f3433ed25e5fb0b111a423d33df108ef9a7f78953ef37fa83fedc8eb16224b,PyPI/requests/2.30.0,0,Marcoux MD5,,TN,,,matched,,
+D126,md5,ef82124ffc8d726c1ee18f0e77ba9a14dbed801bcabd5e469615e6110f333e37,PyPI/certifi/2026.10.18,0,Marcoux MD5,,TN,,,matched,,
+D127,md5,a49b7f8303ed49d9159fda01fd93804373840524ed54747b5e4e8d96870f919a,PyPI/idna/3.14,0,Marcoux MD5,,TN,,,matched,,
+D128,domain,1b7fa58060aed9d98c84337cf73a0717dd9cff5594e428d7132952bed20f53c3,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D129,domain,149b6008a2abdf0f8ad8988816df6baf0ba3311bb013f882b34b2495c5e874ca,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D130,domain,bf2931977046b0b136242f8455b10f083af0334e03a1216e06686460b9cb9940,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D131,url,8c8bae61414c41d68682393153d4848e9a7507e4a915a472a6e916dca8ff4d7d,Public website,0,PhishTank,,TN,,,matched,,
+D132,url,c298c583be39a4a147b8f9a4dc1e4c2b73a4e84b3c158515b393e4d105a4fb12,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D133,sha256,c5ac6717de595dd7b839f87ed232c34b95c9be7eadaea9bcc131b0b3b9f02e46,Bitdefender/2026_12-pendlock-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D134,sha256,577334809529a96584e2d29007cc96a21d693fddefac8d45d212dc46c6720dc5,PyPI/certifi/2023.5.7,0,Marcoux SHA256,,TN,,,matched,,
+D135,url,0df869a85fb1e67886e27917d0cb5a5b858ca5db5922b7c0e31a3cc7547b4b29,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D136,sha256,2d0bb2c7394d3c56ad355eff79ff673a47edaa35fba9806c2f8b07d90f0a26f3,PyPI/requests/2.32.2,0,Marcoux SHA256,,TN,,,matched,,
+D137,md5,6aa2a5a02e3e6ffe83a066ad8e1afbf6f5f946491d74adfa712b4f5ac92a5d62,PyPI/pip/22.1,0,Marcoux MD5,,TN,,,matched,,
+D138,url,be2d53dac6e97dc3929e2dbfdf817596a04d050e85f5ac6cf77134a359f2bf58,OpenPhish,1,PhishTank,45,FN,,medium,matched,,
+D139,domain,9920e80a4901c154adbd91694c638b33a001675d4c6078d497135b839af9de5d,OpenPhish,1,PhishTank,45,FN,,medium,matched,,no_match
+D140,domain,569b60115c1e86e8d9d34fd08ff5d9290ea48c82b43728882bd059a1730cffcc,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D141,url,0b2385f024e9a1979a3ba98af076d129a39633a55932552791d44975dfe5dbb9,OpenPhish,1,PhishTank,45,FN,,medium,matched,,
+D142,sha256,43da60cbe4e2d4335a070e0bc3c23d44d0ecf1c684b49c40f2c90b87dc909124,PyPI/urllib3/2.0.6,0,Marcoux SHA256,,TN,,,matched,,
+D143,sha256,57da6f5cbce4da76adc7948756fe705b810b24e8bb5c71e401e6621c6f381ef9,Bitdefender/2026_11-3am-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D144,domain,299ceb4f4fb209b07efe6df59f8aac706d7676a31f0a3abf724950f8b498f0ed,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D145,domain,0630acc1a365ff5ff88fa46ea4464e4fad49c04f054b218da2cd88c57d022097,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D146,sha256,78cfc7249c36e14d06293b6f37327a0eb5a11c29bf6fa23fc50faccb1c69ac47,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D147,ipv4,f4631b8490aa4751272059b0c3b36eefcef41a336c6a5ecaf7b38850d0e91935,GitHub Meta,0,IPsum,30,TN,,medium,matched,matched,
+D148,md5,ae95a5b600baa17a53729eb5b545034d5185aa548806f44c93ab7e3987d9b4f0,PyPI/certifi/2026.10.23,0,Marcoux MD5,0,TN,,,matched,,
+D149,ipv4,1f07257617805fdf11ae7a34b7155814cc031aefdb124adce529a1529cb96fd7,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D150,md5,045911519be063d7812a41eb938c4ffbb80649ae1d937775ae83d7267da51dc7,Bitdefender/2026_11-3am-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D151,domain,4f7841b9b70862d0933284cd14c3286fccab581560e49d76e0d6b0f90e8a17a4,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D152,md5,e3b93b2aea4265773fc84c5c8a5541d5c88ce56ed04c4c7f260fb0e7faff839f,PyPI/urllib3/2.1.0,0,Marcoux MD5,,TN,,,matched,,
+D153,sha256,daa17e05f6c8f16c34353967e7f08c549c345b6681d44191cc6a3ccc6dee6bdc,PyPI/pip/23.1,0,Marcoux SHA256,,TN,,,matched,,
+D154,md5,3d97497a3bc306d0beb019f8bacbcb77a71f47c9b93011dd44f9b5e262008b16,PyPI/requests/2.32.5,0,Marcoux MD5,,TN,,,matched,,
+D155,sha256,4c254e843e6ae3fea1a304491ec6771c79920d702303fdeaf6cc378445efb95a,PyPI/pip/23.1.1,0,Marcoux SHA256,,TN,,,matched,,
+D156,sha256,1c445e00404ff0f885f29a8bb6b847d4817694de80a778a0d0d6313907234d83,PyPI/requests/2.33.1,0,Marcoux SHA256,,TN,,,matched,,
+D157,sha256,8bfec586180ab0dde632a2db167594f4549f809d36e4128cbb7379127db65c66,PyPI/requests/2.28.2,0,Marcoux SHA256,,TN,,,matched,,
+D158,domain,25bc946cc3b94ef7f6532d936c5d942da67cae9e8339b93a6ef1fa38a82159d9,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D159,md5,6b19d2b89bbceea85ef29495cf1c16364044fe4e2bb308ad7c5c2c44b6dda599,PyPI/pip/22.0.3,0,Marcoux MD5,,TN,,,matched,,
+D160,domain,2774f6d93d0fa2be3428f6585403674ca9b85ca7355485116406e63713172926,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D161,url,148713a53b5e81ffd5259a07fe9dc487e61fe70c6d96181a14ac9d149b3092f5,OpenPhish,1,PhishTank,60,TP,,high,matched,,
+D162,ipv4,80347f07c0b83136ac38c10d3d84817e809f903049a53aa46bbf3a79236b1911,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D163,md5,dd9f11a81f7b9878e80de3ae6cede115ffa4fe535bc04d9e88e9219caa8c7c0a,PyPI/pip/23.3.1,0,Marcoux MD5,,TN,,,matched,,
+D164,md5,b5dba04ae4ef8029846b180b155d4e0c48cc3f676ea96ce06113e04b690b1548,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D165,sha256,88605e089f6c79557d9aa3a45b84dd8e3c0cf6e5577fcdf17b25df703ebfce46,PyPI/certifi/2025.4.26,0,Marcoux SHA256,,TN,,,matched,,
+D166,sha256,b1b71500fa912fdbbb2612cee0ca2055a47c551835c01197b416fcdfe68fe0eb,PyPI/pip/23.2.1,0,Marcoux SHA256,,TN,,,matched,,
+D167,md5,58c2b6b1bd44b9071189d801153a7e75c637bf2ec639268057e8af66d6ef436a,Bitdefender/2026_11-3am-iocs.csv,1,Marcoux MD5,60,TP,,high,matched,,
+D168,domain,9e24068e9249c66a455c3be73a3ac2f1262b6c3a02937ef550bcecdf0fba1482,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D169,md5,b40269182db642ea140b551d3408e058c8f2b1ca4b8f349694ef34e06095869a,PyPI/pip/23.0,0,Marcoux MD5,,TN,,,matched,,
+D170,sha256,307d4f2e66cda1f752f2107a71ffc13f09e00704054b3cdc78b66e2ca58ba816,PyPI/packaging/24.1,0,Marcoux SHA256,,TN,,,matched,,
+D171,url,55421ab29c3b06049101938507599a457a9ca08c000c2511d382a68c81f5d763,OpenPhish,1,PhishTank,20,FN,,,matched,,
+D172,md5,5446b3598b265c61646d4256fd9c3ae8cad7fcf905919f59e14a60f85128c36b,Bitdefender/2026_11-eggstreme-iocs.csv,1,Marcoux MD5,60,TP,,high,matched,,
+D173,sha256,98f04488b4e0db3a9cf12af4375d9770c7477209bffd853635aa288bf816a7a4,PyPI/idna/3.9,0,Marcoux SHA256,,TN,,,matched,,
+D174,md5,3641e97064a618bdc39d2ec5ab93ba0535666aeecc347bf15e23269bef9b9d6c,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D175,url,2c1023ed178f5b3c8d6693307acdb6bbb53ed8becf3c058d146672aa0c66a807,OpenPhish,1,PhishTank,45,FN,,medium,matched,,
+D176,url,d402ebdce78089aa73e3f6986a2e33c417f4a974e7dc1a93fd3a886730157cf7,Public website,0,PhishTank,0,TN,,,matched,,
+D177,domain,6eb1712226a1a75b7483dd34f10566719633b70208af399525160827b51ca7ac,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D178,md5,06b5f7cf67666c3494a84668c9e304fcdaa74b5164e8237f9bdbde4c1bb487d5,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D179,url,470991dfc66cfe5fec607708d3cd31bbded73d205cb1d5900121ef9e3e8a6c0d,Public website,0,PhishTank,0,TN,,,matched,,
+D180,domain,97d436c4a455c9554ba74ce4ed0b73d977f9803556d9729490958c684cad072a,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D181,ipv4,d6646cf2375f76153e2f68e365c2082bc65c7937202b60f5e8a5305665863f7e,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D182,ipv4,ba0f7a72911883483c75fc33c441b86fc9631736a085203856e07dfe827a4e3e,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D183,ipv4,0fea8eb70fca2c5de6acbd1a9f220c1b38282f48a98106579859b6c09989542b,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D184,ipv4,a63caf5398d675722703b19a1de2b549b4a1df930129e5794113dafa9d68b8fb,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D185,ipv4,bb4f5235acf8ba27c9d4346e81ce8299c3ed029b1799c9df6797209923746995,GitHub Meta,0,IPsum,30,TN,,medium,matched,matched,
+D186,sha256,4b06bd05f3351780fdafbb643b99b1ef711d7ee5c5f6ac8ccc3ac1aaafc7175d,PyPI/urllib3/2.0.7,0,Marcoux SHA256,,TN,,,matched,,
+D187,ipv4,b93cf90d4a4c36699045abd95784824608fd712ea0fdb182c8a2bddf0ab477b8,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D188,domain,3db132ed5cb40b72ca3bdd7deee9bc25f7ac02371aaa98281674fde067ea55cc,OpenPhish,1,PhishTank,45,FN,,medium,matched,,no_match
+D189,md5,10074dca4fefaa01e212c739b55dada78d3e573794ed3b7e892d6c649526ad5f,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,60,TP,,high,matched,,
+D190,domain,4dd591955a1932bafce05a06aa65ff9498abee3a6c1eddcc1ec62f1428a736fc,OpenPhish,1,PhishTank,45,FN,,medium,matched,,no_match
+D191,sha256,f6e5a9110d83ada9887198fc76f1c8bb74c866929da8246963b5c97ec8fa6c7e,PyPI/urllib3/2.0.0a4,0,Marcoux SHA256,,TN,,,matched,,
+D192,md5,0d07e0ba5a3cf592c578576783fe627879ce597e2075faced8dff562e85e9e6b,Bitdefender/2026_11-eggstreme-iocs.csv,1,Marcoux MD5,20,FN,,,matched,,
+D193,sha256,abf320b1fa1fd6b53d7f1254759d258b5141bf36054efca8f5730d4f6466101a,PyPI/certifi/2022.9.24,0,Marcoux SHA256,,TN,,,matched,,
+D194,sha256,b2b3ec1bba2058c19c8f66c58374da117b4f1ca89d861ada850b565aee542d67,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D195,ipv4,79150ce15f9d2ef49de25497807ed0025a514535aee24ef4db58c6856f8db82c,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D196,sha256,04733904187cdfd1cf28e13a2dd5ac2118d52f451dbacfc7ff628831d4a435f5,PyPI/certifi/2025.10.5,0,Marcoux SHA256,,TN,,,matched,,
+D197,md5,3a62a0e073047be5e6c3acd590436458021345626e53ea265fa3ec1ea5f22a03,Bitdefender/2026_11-eggstreme-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D198,md5,a5f19853e16c6322f6d74b1e6e2b88d22a356f95378a455d473c4e69823d3f70,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D199,ipv4,5cb133fe0da24dcafb39c0413d0a2e9459e6a52b838292a34c7d96605a6e2bb4,GitHub Meta,0,IPsum,10,TN,,,matched,matched,
+D200,domain,b9e9eae79a2f9ce71a2abcb965513009193e7aab916e34ddaa1b3366edf5566a,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D201,sha256,80385dd294bbb7569113a66e05b8781b509f68999c41783234dbb0817e64a930,PyPI/requests/2.32.3,0,Marcoux SHA256,,TN,,,matched,,
+D202,domain,5ae085eab4d9770329772c5f2dfdb8e1192f6af4a899010a599b2b7dfa63605b,OpenPhish,1,PhishTank,45,FN,,medium,matched,,no_match
+D203,ipv4,1da5a793a96831ffd521404d4daad1492da829c1aba4ffab66168b1290bfbba1,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D204,url,918ed6fc43f970c8d9a64c7625017eb34a91adbc441acbccc8668e255899f237,Public website,0,PhishTank,0,TN,,,matched,,
+D205,domain,d5418dad547c9c81fc68fb62f956cf4c88c0f20c86ccf692325068c6836e7d2e,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D206,sha256,830d8660bdeec685a90c95c78eb758ae59aaf8d484e8593e85e3bbfe5fb4b3ca,PyPI/urllib3/2.0.0a2,0,Marcoux SHA256,,TN,,,matched,,
+D207,ipv4,0770696c233b5546e65f8361a72f9ca708b7bb1c4be5f5113e7bd811aafd2127,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D208,domain,a7b1ceaf83f7f0b3885d75352747dd1053b97e3cfcc582d07880f1ea11a12486,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D209,md5,9ac57379259b1a10f9aca855fb5d974b7c6683cc8cb9aec056cc351e4cd230bd,Bitdefender/2026_11-eggstreme-iocs.csv,1,Marcoux MD5,60,TP,,high,matched,,
+D210,md5,03dc4456a68715b21e782157ab5c942ef63f5800dd8f379972707295aa8ea4f1,Bitdefender/2026_11-3am-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D211,md5,437388777645efcc11e625b79c60d13bee6018e7a6e9c7d0ef7d96373b1c5862,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D212,md5,13ea3408935752b87168fb049374049d47c1f82416939dee4f02c1fc2fffc341,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D213,ipv4,ddb66d01a0688b7ffbc70915a4dfa13fa16666e99c27e756d711b0ebd5c9fa20,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D214,domain,baa5afb2d15bb1c36ad352674687d4349efa866e14060259afc04cf1d74a1a88,OpenPhish,1,PhishTank,45,FN,,medium,matched,,no_match
+D215,sha256,5500c02f0ee09f40d2aca34ed02fe9d5fe4250111e55249d8035c282bbd4c586,PyPI/pip/26.2.1,0,Marcoux SHA256,,TN,,,matched,,
+D216,domain,f2fa46fc6ae46516b85bd6c40e0c13242b013afaa1dfcac3b4edc1a762f4ef96,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D217,domain,90e654304b2cefea341a61c85097eee6d66994b4f5aa280c5d32fe7d9679eefd,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D218,sha256,62ffd78c4dcd30ae72569c0b6a8edd2f950aa348d892cfdc463361cc7b24f770,PyPI/pip/22.1.2,0,Marcoux SHA256,,TN,,,matched,,
+D219,domain,7d094aca2f7934043aada90543da714536efa28483fb5741b69e00f62e0e4e42,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D220,sha256,370e527a2886bc5e5669dd28bbfb63e43f19dd6fae54e3a4c4df2f20d03a4a35,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,60,TP,,high,matched,,
+D221,md5,dcba9adbf0b2939a481d11dbeee9c19e8a1782a425cafcec4482cc9f445338be,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D222,md5,6361dd9708c963f93acc39138ba2fe2cdac8852316bc71e74dfee99cd664cb96,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux MD5,,FN,,,no_match,,
+D223,domain,f40e6c339550aef0bbb04f50b471e4fb57dee65ee058f2e6090dd481ffe6bef6,OpenPhish,1,PhishTank,45,FN,,medium,matched,,no_match
+D224,url,bda275985151550888224e96782e0a4795b5bd12f959884aa202e4f48a8aaebd,Public website,0,PhishTank,20,TN,,,matched,,
+D225,domain,c2629ec03e50fddb1f45e3fb7e884dd560890291c271c8f402d4f95dfe2ba0b9,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D226,ipv4,efc645ab79aa0351be35bd11105634f005bb3771a6cd3d16222e8aef87056f67,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D227,ipv4,417202a18b116124d765fbe61ba267c279c6f3d459ebfc837ef24f1ea79c3a63,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D228,ipv4,2a9793a689ea456968191ce411377e3b967520e06a02d48ed4878a98715ff37c,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D229,ipv4,2c73751549e42b8ff5aebde81e912226caf9b3822bd5b98edc900fbe2643b7d4,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D230,domain,336a9113151d5b354aae6f0a57352d200ffda0263f1dcb3ad00b116c50a315df,OpenPhish,1,PhishTank,60,TP,,high,matched,,no_match
+D231,ipv4,85dfc879d30e59bbd55021f76d4725c2419bb220b452ade1b37b024739c78d9f,GitHub Meta,0,IPsum,30,TN,,medium,matched,matched,
+D232,ipv4,c3df3ef6730ed1a222ed2ba650845a0bf9918cb8b9aa4608c2991ab0c89b8dbb,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D233,ipv4,468a5ce6a944de187cca1c7ce5a7fdac3d4cb401b0e31f236c1d9cbf8c64d82f,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D234,ipv4,6dd16576e1ffb9ced88dbe5d529cf310a84858a8cf03a86af594cffb0f342e7c,GitHub Meta,0,IPsum,30,TN,,medium,matched,matched,
+D235,ipv4,9eb6a68107ed69eac258c08b5ccb0e076ec3f36521f92fdc3edfb3741c4630f0,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D236,domain,26e2b114ac109e3a9d3ea1566f2747adce24637221a0e17fbfff1ba1499e5542,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D237,domain,e01e04ec560fadf79cd5ffc0f15cfae5e700d6c6c7273e496684981ce3232a45,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D238,ipv4,6eb06121a6d9edd15e7d413715d1cd2e3e7701b86b62a09923078f5ac1612840,GitHub Meta,0,IPsum,0,TN,,,matched,matched,
+D239,sha256,25b2efe34881d50cb73eb054c2f1f9ffc26a7e6e2d36e52da5e86ad396cf72a9,Bitdefender/2026_12-pendlock-iocs.csv,1,Marcoux SHA256,60,TP,,high,matched,,
+D240,sha256,5121908e8b97e88f7ceb0c315d5c55535aabd440fd3626d0f7753bf3d742e522,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D241,domain,3aa0e6295eef51378ca3860bba32d4be29f0a5097307a798cc6b491bc383339a,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D242,url,5c909ba94925a838d14b7b37880a99166d5a9bf80ac9ba02dde10eeb0165177b,Public website,0,PhishTank,,TN,,,matched,,
+D243,domain,0b7d90a99242cac7e6af27bd28f62d9f1a12c98c5421b4cb93ef8738c1e26d71,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D244,sha256,b621169333a442cd7aa34395258487dc0eb8452f4e9d9beba9e934ad84a61210,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D245,url,ae49ba17a3351a7d9211bc3376329af674e46c1023217e4298056e2cc886aeb4,Public website,0,PhishTank,0,TN,,,matched,,
+D246,url,ba5815b16c1023fe00efe6565b55bf746a4fa486bc02fed147a2b791fcbd368a,Public website,0,PhishTank,0,TN,,,matched,,
+D247,sha256,5466dee4a3fa00b7ee517fde9d9ed74a09d3fc19f73b33d81051f72b7d62a595,Bitdefender/2026_12-pendlock-iocs.csv,1,Marcoux SHA256,60,TP,,high,matched,,
+D248,sha256,d1fa144b147db1c39c62f45a8715258519dc4d97404b229ebeb9fe26d9313d6a,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D249,domain,181f689ed6e076f7a3f894714ff5f91f4ab6dd87bb3fa90f8bc0cb56493f5926,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D250,url,8ca9dfb3f657b204113bd92e0c7ed2ff3a3ea821049937a9215d2a46597f924a,Public website,0,PhishTank,0,TN,,,matched,,
+D251,domain,c1f14283a37685cd1dbae0fd4cc3484773f2ca46052989b15624372a0223dc04,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D252,url,c401af41724fed3ffde56fda9efbebe159be505328168149d13a61387da67db1,Public website,0,PhishTank,0,TN,,,matched,,
+D253,sha256,c192b3e215d896e8e894bdba34a8200e29e9aea38f1ab87ad731eb3bd1c0feb3,Bitdefender/2026_12-pendlock-iocs.csv,1,Marcoux SHA256,60,TP,,high,matched,,
+D254,sha256,b2d9b5992e528e5bb4ef10e37a75c38c15f0e2611d5a14a28976b47705673ec2,Bitdefender/2026_12-pendlock-iocs.csv,1,Marcoux SHA256,60,TP,,high,matched,,
+D255,url,a0855948d16b3af6ca667011e11725882aa550598bff683341d91082ee28d1b2,Public website,0,PhishTank,,TN,,,no_match,,
+D256,url,15679179ff391e432a7ca3c5fbbf4b2ae149e3fd3caf281e7aa76df35422a2db,Public website,0,PhishTank,0,TN,,,matched,,
+D257,domain,3d67884fa2715c853f9590808b3822808774030dd46cccbf6609b4cb5823f3e6,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D258,sha256,0b3517e969f5207744c0c53e232636c8c9542b4c4c4b088700c6e889e5c1c6ae,Bitdefender/2026_12-pendlock-iocs.csv,1,Marcoux SHA256,60,TP,,high,matched,,
+D259,sha256,936af4a08622f1a4d4bb6f0168a621b205b13fea428a29eec3f52623d3e4a7d8,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,60,TP,,high,matched,,
+D260,sha256,644e2094daff9ffa264c34ad465a66632d25fed15961558f8e561e3438e1e20a,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D261,sha256,98c4f0d4d9ec5a40859538de26f13ee3d4a920f825d2ca0edce4f389318b2b78,Bitdefender/2026_12-nemesiis-iocs.csv,1,Marcoux SHA256,60,TP,,high,matched,,
+D262,sha256,7018b953380c794f7366522350aadb57a39b1a84b4a4865a90675204239a3cf2,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,60,TP,,high,matched,,
+D263,sha256,6a46ba697864ca87c5574daf9e7fb40aa17606099ef0dbe18b7378c7b8913a06,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D264,sha256,557da005d7df51b7ec369d3fc38de19b0f8db310856a0bbe3160da775d111e8d,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D265,domain,981ce45553e55a65c3c9f3e874173e17afbc8c79ab360da44b2d09c111ce9a2b,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D266,sha256,77846d1e9a22cb59d3da49674404fcbb768f4309cada52a6b82b6ece5b30d0b9,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,60,TP,,high,matched,,
+D267,url,34da813058fd986f08893602ada6396c4b9dfbd4906ec049d6e7fdcf780c3fb1,Public website,0,PhishTank,0,TN,,,matched,,
+D268,sha256,29e9b00d995bf17b9acc3f88be4a48efa5247e798ea9696b64fba0a7a8d3e655,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,60,TP,,high,matched,,
+D269,url,d0a2599c808b6c8001aea643ddf890dae1d4af636550e3218c2cea56a1e69b9b,Public website,0,PhishTank,0,TN,,,matched,,
+D270,sha256,27bb9dca2c651e7fde122f0ee09dd6ffcaf6d806b659068e439ce97041798f38,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D271,domain,a06a80ef28c274f8c96f4b04aa8892450d4cb358c2c016acf8bc5dc7c095d479,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D272,url,62c8723e474f9de18a3ff595f5d2fbaf9f5bea21a91527b93142fbb5360c3cd7,Public website,0,PhishTank,0,TN,,,matched,,
+D273,domain,cdb772af963568d25dbedfc127886bdd184d63fab7c693e55963e501806645dd,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D274,url,1f89402baecbef7ba5e1a40979467121f8156fc5ef1cb7cd84de319fbccd9a67,Public website,0,PhishTank,0,TN,,,matched,,
+D275,sha256,ac27ab102e7732623fd8f3bc38d801acb16b871a47cb3a130b67163c5affe667,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D276,domain,031747f3c4f7dc5930bd5d4f89fb246c94c495d51611dd896be13c2c10221107,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D277,sha256,babf548cc3030a1dd14e92f1b9d54a5f30d7046c20cc73dba4af1fa479f62539,Bitdefender/2026_11-3am-iocs.csv,1,Marcoux SHA256,60,TP,,high,matched,,
+D278,sha256,34294fb0ca2824922152c04843683398c97e0eb7af22b4d566a4f3b4fc88c1bd,Bitdefender/2026_08-silkparasite-iocs.csv,1,Marcoux SHA256,,FN,,,no_match,,
+D279,domain,a604015adb4fd1962567d6d7d531817f9d17ccc5a3e45b60efc5b8f570117329,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D280,url,8c6b9ae8b41a2b697e93a8022f4c142bde5266a6c35474298270d59a7ec19678,Public website,0,PhishTank,0,TN,,,matched,,
+D281,domain,a34e889d9ddf16e68149189651d6a53bceed4bdbcafa846a6c5d9d5d7e12e01f,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D282,domain,e124a5f04358c63b116e9fa13e23e48cdbf78993fa8809534efa8eadfbdfa279,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D283,url,661615ad0dcfe521f00005df06cf9fd1ef517082a5e78dfb13eddc273be3bc16,Public website,0,PhishTank,0,TN,,,matched,,
+D284,domain,e080c3c692d247f19e9e4ad48fafd69adcff5c470abad0b52468cc84c68d4dcc,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D285,domain,316a2dabd2fa4e248fd16691d40d28488cd01d1e3eb73900475a5008724bed66,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D286,domain,92ead400b6b0e16d6cbe1a2bb762b1c2d315c470cc41aebee929f8075f202002,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D287,domain,4920e0ae4f24aba449b2145ab17145526035b4ea683b9630a579388a4ef0141a,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D288,url,524ef47c1d6ca08bd1d305cd12aa2a45bb9cd11b84d7396b4b85060d06eee7d9,Public website,0,PhishTank,0,TN,,,matched,,
+D289,domain,8855907f921c7ca5f228a5e9c39a29a6e6ad4a26238364f29c3bb569423b072d,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D290,domain,f01db6ae5adf49fc0473348d9274c837bace177293aa0129c1065b2f56299212,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D291,url,59290e4e58d25419206c95748a589b93c4f3f411bd27e22ecd44a6df03e54891,Public website,0,PhishTank,0,TN,,,matched,,
+D292,url,e1cf53ee553d981fc9e93d8f053aab9f497e60d30e775ced13aef40418d7d043,Public website,0,PhishTank,0,TN,,,matched,,
+D293,url,5fb8386fa91487211c03ad5bc228523bfca868a7fd69a3700e4017453f232365,Public website,0,PhishTank,,TN,,,matched,,
+D294,url,531dbce7f7a0695862e977ea3580a78a6f6f81ee55bc721d2421b32178433846,Public website,0,PhishTank,0,TN,,,matched,,
+D295,domain,eee629b5698213bfd09e44f34440aadea11e5e5182b9270244e1dda04f86571b,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D296,domain,e59390267f928446c50ba982cc50b7a4a7d60b2987998bddb22719aacacf3467,Public project,0,PhishTank,0,TN,,,matched,,no_match
+D297,url,6e53a302927d1d2fbc35556313a8cbcea11ba97564156293bc151aea6d45b35f,Public website,0,PhishTank,0,TN,,,matched,,
+D298,url,4f9b77d25ee5fd9b8db222e469d4532718205fa07041a421ffae7279c986262c,Public website,0,PhishTank,0,TN,,,matched,,
+D299,url,c1c5b3a70be0f315560b0348534874844ff9bb0c6fead5313405404cacaa7d7c,Public website,0,PhishTank,0,TN,,,matched,,
+D300,url,e20ba83bd415042f39e999a5107403a9bde9dc605c9cf1bb1d77ee68e0403203,Public website,0,PhishTank,0,TN,,,matched,,

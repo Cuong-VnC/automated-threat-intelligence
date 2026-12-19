@@ -1,0 +1,235 @@
+{
+  "schema_version": "enriched-1.0",
+  "source_schema_version": "1.0",
+  "origin": "project1",
+  "source_run_id": "portfolio-release-demo",
+  "source_generated_at": "2026-12-13T14:24:48.771206Z",
+  "sources": [
+    {
+      "source_id": "src-cec3f67de6320649c32259e6",
+      "sha256": "cec3f67de6320649c32259e6ecdde2948539393c8c14a00891fa5ac3d07ca98d",
+      "synthetic": true
+    }
+  ],
+  "enrichment_run_id": "ceb0d7511c164f528e34bc450ff789fc",
+  "generated_at": "2026-12-19T08:15:52.764907+00:00",
+  "mode": "fixture",
+  "policy_version": "1.0",
+  "run_status": "complete",
+  "alerts": [
+    {
+      "alert_id": "al-f0ee9aefe459a39c6cf32bdb",
+      "rule_id": "71ce3d7f-3862-42a2-b2f2-0ff10319b2db",
+      "level": "high",
+      "timestamp": "2026-01-12T09:00:01.1234567Z",
+      "event_id": 1102,
+      "evidence_ids": [
+        "ev-575eb0926f47b286b4c75938"
+      ],
+      "attack_techniques": [
+        "T1685.005"
+      ],
+      "disposition": "needs_review",
+      "synthetic": true,
+      "rule_title": "Security Audit Log Cleared With Recorded Subject",
+      "rule_status": "experimental",
+      "user_ref": "4c5d71a048db5ca1",
+      "host_ref": "400e5e4a69f1a557",
+      "score_id": 4,
+      "assessment": {
+        "score": null,
+        "confidence": 0,
+        "direct": 0,
+        "coverage": [
+          0,
+          0
+        ],
+        "reasons": [],
+        "uncertain": false,
+        "state": "no_ioc",
+        "ties": []
+      },
+      "suggested_priority": "high",
+      "iocs": [],
+      "reviews": []
+    },
+    {
+      "alert_id": "al-f3d99c19e408807f5db142c6",
+      "rule_id": "efb7ec52-b5c3-4c2d-8bb4-4b748d413285",
+      "level": "medium",
+      "timestamp": "2026-01-12T09:00:02.1234567Z",
+      "event_id": 4698,
+      "evidence_ids": [
+        "ev-e6c5c37a7d865c77840a36a0"
+      ],
+      "attack_techniques": [
+        "T1053.005"
+      ],
+      "disposition": "needs_review",
+      "synthetic": true,
+      "rule_title": "Hidden SYSTEM Scheduled Task With Tasklist Command",
+      "rule_status": "experimental",
+      "user_ref": "4c5d71a048db5ca1",
+      "host_ref": "400e5e4a69f1a557",
+      "score_id": 5,
+      "assessment": {
+        "score": null,
+        "confidence": 0,
+        "direct": 0,
+        "coverage": [
+          0,
+          0
+        ],
+        "reasons": [],
+        "uncertain": false,
+        "state": "restricted",
+        "ties": []
+      },
+      "suggested_priority": "medium",
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "domain",
+          "display": "schemas[.]microsoft[.]com",
+          "scope": "unclassified",
+          "handling": "restricted",
+          "reason": "xml_context",
+          "indicator_id": null,
+          "providers": []
+        },
+        {
+          "position": 1,
+          "kind": "url",
+          "display": "hxxp://schemas[.]microsoft[.]com/windows/2004/02/mit/task",
+          "scope": "unclassified",
+          "handling": "restricted",
+          "reason": "xml_context",
+          "indicator_id": null,
+          "providers": []
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "al-ed98366f6b6faf9fcaebd0b0",
+      "rule_id": "6203af57-2069-42ad-802f-b718b6f7abf5",
+      "level": "medium",
+      "timestamp": "2026-01-12T09:00:04.1234567Z",
+      "event_id": 4720,
+      "evidence_ids": [
+        "ev-b7a147f34ba9c00d9f58796d"
+      ],
+      "attack_techniques": [
+        "T1136"
+      ],
+      "disposition": "needs_review",
+      "synthetic": true,
+      "rule_title": "User Account With Machine-Like Name And Users Primary Group",
+      "rule_status": "experimental",
+      "user_ref": "4c5d71a048db5ca1",
+      "host_ref": "400e5e4a69f1a557",
+      "score_id": 3,
+      "assessment": {
+        "score": null,
+        "confidence": 0,
+        "direct": 0,
+        "coverage": [
+          0,
+          0
+        ],
+        "reasons": [],
+        "uncertain": false,
+        "state": "no_ioc",
+        "ties": []
+      },
+      "suggested_priority": "medium",
+      "iocs": [],
+      "reviews": []
+    },
+    {
+      "alert_id": "al-c95f3bd4369201c0e1f8863c",
+      "rule_id": "2094883a-4e48-43ad-b5d9-9a867391d59d",
+      "level": "high",
+      "timestamp": "2026-01-12T09:00:05.1234567Z",
+      "event_id": 4104,
+      "evidence_ids": [
+        "ev-f6c52b94c07b6a886092b496"
+      ],
+      "attack_techniques": [
+        "T1059.001"
+      ],
+      "disposition": "needs_review",
+      "synthetic": true,
+      "rule_title": "PowerShell Script Block References MiniDump And LSASS",
+      "rule_status": "experimental",
+      "user_ref": "4c5d71a048db5ca1",
+      "host_ref": "400e5e4a69f1a557",
+      "score_id": 2,
+      "assessment": {
+        "score": null,
+        "confidence": 0,
+        "direct": 0,
+        "coverage": [
+          0,
+          0
+        ],
+        "reasons": [],
+        "uncertain": false,
+        "state": "restricted",
+        "ties": []
+      },
+      "suggested_priority": "high",
+      "iocs": [
+        {
+          "position": 0,
+          "kind": "ipv4",
+          "display": "[đã ẩn]",
+          "scope": "non_public",
+          "handling": "restricted",
+          "reason": "non_public",
+          "indicator_id": null,
+          "providers": []
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "alert_id": "al-06b1b21beb8d8614c39f1ee2",
+      "rule_id": "2ca59da4-c14c-4306-aa74-df7b438cfa37",
+      "level": "medium",
+      "timestamp": "2026-01-12T09:00:06.1234567Z",
+      "event_id": 13,
+      "evidence_ids": [
+        "ev-918ea7ada63616154922ab44"
+      ],
+      "attack_techniques": [
+        "T1112"
+      ],
+      "disposition": "needs_review",
+      "synthetic": true,
+      "rule_title": "PowerShell Execution Policy Registry Value Set To Permissive Mode",
+      "rule_status": "experimental",
+      "user_ref": null,
+      "host_ref": "400e5e4a69f1a557",
+      "score_id": 1,
+      "assessment": {
+        "score": null,
+        "confidence": 0,
+        "direct": 0,
+        "coverage": [
+          0,
+          0
+        ],
+        "reasons": [],
+        "uncertain": false,
+        "state": "no_ioc",
+        "ties": []
+      },
+      "suggested_priority": "medium",
+      "iocs": [],
+      "reviews": []
+    }
+  ],
+  "count": 5,
+  "scope": "all"
+}

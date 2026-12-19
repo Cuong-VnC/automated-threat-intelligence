@@ -1,0 +1,2209 @@
+{
+  "events_sha256": "b758912c44a6bf3c2cffd9288485046720c71d045cbc7348dffce16bdc855411",
+  "snapshot_sha256": "da77ffd594833deae1b417a9e00377b7710c84abd0134511da18e36919052ec0",
+  "records": {
+    "ev-575eb0926f47b286b4c75938": {
+      "record_id": 1,
+      "channel": "Security",
+      "event_id": 1102,
+      "timestamp": "2026-01-12T09:00:01.1234567Z",
+      "provider": "Microsoft-Windows-Eventlog"
+    },
+    "ev-e6c5c37a7d865c77840a36a0": {
+      "record_id": 2,
+      "channel": "Security",
+      "event_id": 4698,
+      "timestamp": "2026-01-12T09:00:02.1234567Z",
+      "provider": "Microsoft-Windows-Security-Auditing"
+    },
+    "ev-f6c52b94c07b6a886092b496": {
+      "record_id": 5,
+      "channel": "Microsoft-Windows-PowerShell/Operational",
+      "event_id": 4104,
+      "timestamp": "2026-01-12T09:00:05.1234567Z",
+      "provider": "Microsoft-Windows-PowerShell"
+    }
+  },
+  "common": [
+    "host",
+    "user_sid",
+    "logon_id"
+  ],
+  "ioc": {
+    "D001": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 54,
+          "undetected": 38,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T10:38:40+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 44,
+        "reporters": 6,
+        "reports": 6,
+        "usage": "Data Center/Web Hosting/Transit",
+        "observed": "2026-12-19T04:01:11+00:00"
+      }
+    },
+    "D002": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 7,
+          "suspicious": 3,
+          "harmless": 48,
+          "undetected": 34,
+          "timeout": 0
+        },
+        "observed": "2026-12-09T01:05:51+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 100,
+        "reporters": 227,
+        "reports": 721,
+        "usage": "Data Center/Web Hosting/Transit",
+        "observed": "2026-12-19T09:02:38+00:00"
+      }
+    },
+    "D003": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 1,
+          "suspicious": 1,
+          "harmless": 55,
+          "undetected": 35,
+          "timeout": 0
+        },
+        "observed": "2026-12-14T00:03:47+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 31,
+        "reporters": 5,
+        "reports": 8,
+        "usage": "Data Center/Web Hosting/Transit",
+        "observed": "2026-12-18T17:23:44+00:00"
+      }
+    },
+    "D004": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 11,
+          "suspicious": 4,
+          "harmless": 45,
+          "undetected": 32,
+          "timeout": 0
+        },
+        "observed": "2026-12-09T18:46:53+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 100,
+        "reporters": 514,
+        "reports": 932,
+        "usage": "Fixed Line ISP",
+        "observed": "2026-12-19T06:44:26+00:00"
+      }
+    },
+    "D005": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 1,
+          "harmless": 53,
+          "undetected": 38,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T04:10:11+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 8,
+        "reports": 11,
+        "usage": "Data Center/Web Hosting/Transit",
+        "observed": "2026-12-19T09:34:24+00:00"
+      }
+    },
+    "D006": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 1,
+          "suspicious": 3,
+          "harmless": 56,
+          "undetected": 32,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T08:38:39+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 24,
+        "reporters": 2,
+        "reports": 5,
+        "usage": "Data Center/Web Hosting/Transit",
+        "observed": "2026-12-18T08:20:18+00:00"
+      }
+    },
+    "D007": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 2,
+          "harmless": 53,
+          "undetected": 37,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T14:46:06+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Mobile ISP"
+      }
+    },
+    "D008": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 3,
+          "suspicious": 3,
+          "harmless": 53,
+          "undetected": 33,
+          "timeout": 0
+        },
+        "observed": "2026-12-17T12:37:59+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 100,
+        "reporters": 37,
+        "reports": 51,
+        "usage": "Data Center/Web Hosting/Transit",
+        "observed": "2026-12-18T23:37:10+00:00"
+      }
+    },
+    "D009": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 4,
+          "suspicious": 3,
+          "harmless": 51,
+          "undetected": 34,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T10:38:40+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Data Center/Web Hosting/Transit",
+        "observed": "2026-09-26T21:01:32+00:00"
+      }
+    },
+    "D010": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 11,
+          "suspicious": 5,
+          "harmless": 47,
+          "undetected": 29,
+          "timeout": 0
+        },
+        "observed": "2026-12-05T21:04:17+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 100,
+        "reporters": 794,
+        "reports": 2499,
+        "usage": "Data Center/Web Hosting/Transit",
+        "observed": "2026-12-19T11:10:30+00:00"
+      }
+    },
+    "D011": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 2,
+          "suspicious": 3,
+          "harmless": 54,
+          "undetected": 33,
+          "timeout": 0
+        },
+        "observed": "2026-11-23T18:41:32+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Data Center/Web Hosting/Transit",
+        "observed": "2026-06-16T13:50:39+00:00"
+      }
+    },
+    "D012": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 1,
+          "suspicious": 2,
+          "harmless": 55,
+          "undetected": 34,
+          "timeout": 0
+        },
+        "observed": "2026-12-05T15:45:07+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Data Center/Web Hosting/Transit",
+        "observed": "2026-06-12T13:51:33+00:00"
+      }
+    },
+    "D013": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 3,
+          "suspicious": 3,
+          "harmless": 52,
+          "undetected": 34,
+          "timeout": 0
+        },
+        "observed": "2026-12-14T22:14:51+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 100,
+        "reporters": 58,
+        "reports": 78,
+        "usage": "Fixed Line ISP",
+        "observed": "2026-12-19T09:43:03+00:00"
+      }
+    },
+    "D014": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 9,
+          "suspicious": 5,
+          "harmless": 48,
+          "undetected": 30,
+          "timeout": 0
+        },
+        "observed": "2026-12-12T23:05:45+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 100,
+        "reporters": 55,
+        "reports": 81,
+        "usage": "Fixed Line ISP",
+        "observed": "2026-12-19T10:05:13+00:00"
+      }
+    },
+    "D015": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 1,
+          "suspicious": 2,
+          "harmless": 53,
+          "undetected": 36,
+          "timeout": 0
+        },
+        "observed": "2026-12-13T04:40:55+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 23,
+        "reporters": 3,
+        "reports": 5,
+        "usage": "Mobile ISP",
+        "observed": "2026-12-18T16:50:34+00:00"
+      }
+    },
+    "D031": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 66,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 10,
+          "confirmed-timeout": 0
+        },
+        "size": 42619,
+        "file_type": "ZIP",
+        "observed": "2025-12-16T11:12:14+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D032": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 21,
+          "suspicious": 0,
+          "harmless": 45,
+          "undetected": 27,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T13:01:35+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D033": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 55,
+          "undetected": 37,
+          "timeout": 0
+        },
+        "observed": "2026-12-17T14:21:03+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Content Delivery Network"
+      }
+    },
+    "D034": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 43,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 19,
+          "timeout": 0,
+          "failure": 4,
+          "type-unsupported": 7,
+          "confirmed-timeout": 0
+        },
+        "size": 1119704,
+        "file_type": "Office Open XML Document",
+        "threat_label": "trojan.macros/obfdldr",
+        "observed": "2026-12-17T07:32:23+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D035": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 43,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 21,
+          "timeout": 0,
+          "failure": 5,
+          "type-unsupported": 4,
+          "confirmed-timeout": 0
+        },
+        "size": 7793234,
+        "file_type": "Win32 EXE",
+        "threat_label": "trojan.vulndriver/abminer",
+        "observed": "2026-12-19T04:00:57+00:00",
+        "examples": [
+          "AhnLab-V3 · CoinMiner/Win.Generic.R808350",
+          "alibabacloud · Miner:Win/CoinMiner.SP",
+          "ALYac · Trojan.Agent.CoinMiner",
+          "Antiy-AVL · RiskWare/Win64.Agent"
+        ]
+      },
+      "ThreatFox": {}
+    },
+    "D036": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 65,
+          "timeout": 0,
+          "failure": 1,
+          "type-unsupported": 9,
+          "confirmed-timeout": 0
+        },
+        "size": 74165,
+        "file_type": "ZIP",
+        "observed": "2026-08-10T07:02:08+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D037": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 65,
+          "timeout": 0,
+          "failure": 1,
+          "type-unsupported": 8,
+          "confirmed-timeout": 0
+        },
+        "size": 121444,
+        "file_type": "ZIP",
+        "observed": "2026-07-14T20:03:52+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D038": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 14,
+          "suspicious": 2,
+          "harmless": 46,
+          "undetected": 31,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T08:45:13+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D039": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 42,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 21,
+          "timeout": 4,
+          "failure": 1,
+          "type-unsupported": 4,
+          "confirmed-timeout": 1
+        },
+        "size": 6378917,
+        "file_type": "Win32 EXE",
+        "threat_label": "trojan.qwexlafiba/usbllc26",
+        "observed": "2026-12-19T04:00:28+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D040": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 92,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T04:30:52+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Data Center/Web Hosting/Transit"
+      }
+    },
+    "D041": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 17,
+          "suspicious": 2,
+          "harmless": 42,
+          "undetected": 31,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T09:58:35+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D042": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D043": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 68,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 7,
+          "confirmed-timeout": 0
+        },
+        "size": 1812804,
+        "file_type": "ZIP",
+        "observed": "2026-05-01T10:11:39+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D044": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 65,
+          "timeout": 0,
+          "failure": 1,
+          "type-unsupported": 8,
+          "confirmed-timeout": 0
+        },
+        "size": 131584,
+        "file_type": "ZIP",
+        "observed": "2026-07-14T20:01:53+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D045": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 13,
+          "suspicious": 2,
+          "harmless": 48,
+          "undetected": 30,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T09:02:25+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D046": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 63,
+          "timeout": 0,
+          "failure": 4,
+          "type-unsupported": 10,
+          "confirmed-timeout": 0
+        },
+        "size": 143835,
+        "file_type": "Python Wheel package",
+        "observed": "2024-05-30T15:39:59+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D047": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 14,
+          "suspicious": 1,
+          "harmless": 47,
+          "undetected": 30,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T19:07:41+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D048": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 14,
+          "suspicious": 1,
+          "harmless": 49,
+          "undetected": 29,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T09:47:36+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D049": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 52,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 14,
+          "timeout": 1,
+          "failure": 2,
+          "type-unsupported": 4,
+          "confirmed-timeout": 0
+        },
+        "size": 187904,
+        "file_type": "Win32 EXE",
+        "threat_label": "trojan.lazy/spicerat",
+        "observed": "2026-12-05T09:20:42+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D050": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 59,
+          "timeout": 0,
+          "failure": 1,
+          "type-unsupported": 12,
+          "confirmed-timeout": 0
+        },
+        "size": 155170,
+        "file_type": "ZIP",
+        "observed": "2022-06-04T10:24:33+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D051": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 66,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 9,
+          "confirmed-timeout": 0
+        },
+        "size": 161216,
+        "file_type": "Python Wheel package",
+        "observed": "2026-05-28T13:15:13+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D052": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D053": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 18,
+          "suspicious": 0,
+          "harmless": 46,
+          "undetected": 29,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T09:26:27+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D054": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 63,
+          "timeout": 0,
+          "failure": 2,
+          "type-unsupported": 10,
+          "confirmed-timeout": 0
+        },
+        "size": 74021,
+        "file_type": "ZIP",
+        "observed": "2026-01-10T15:41:54+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D055": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 14,
+          "suspicious": 1,
+          "harmless": 49,
+          "undetected": 29,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T10:47:49+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D056": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 13,
+          "suspicious": 1,
+          "harmless": 49,
+          "undetected": 30,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T11:10:45+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D057": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 11,
+          "suspicious": 2,
+          "harmless": 47,
+          "undetected": 32,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T14:43:11+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D058": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D059": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 40,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 29,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 4,
+          "confirmed-timeout": 0
+        },
+        "size": 93696,
+        "file_type": "Win32 DLL",
+        "threat_label": "trojan.eggstreme/dllhijack",
+        "observed": "2026-12-12T06:05:41+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D060": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 5,
+          "suspicious": 1,
+          "harmless": 52,
+          "undetected": 35,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T10:52:30+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D061": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 64,
+          "timeout": 0,
+          "failure": 2,
+          "type-unsupported": 9,
+          "confirmed-timeout": 0
+        },
+        "size": 2064688,
+        "file_type": "Python Wheel package",
+        "observed": "2024-04-09T17:13:00+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D062": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 14,
+          "suspicious": 1,
+          "harmless": 48,
+          "undetected": 29,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T18:08:27+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D063": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 33,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T14:31:42+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D064": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 62,
+          "undetected": 30,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T00:00:08+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D065": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D066": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 66,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 9,
+          "confirmed-timeout": 0
+        },
+        "size": 62574,
+        "file_type": "Python Wheel package",
+        "observed": "2026-05-20T00:45:13+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D067": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 16,
+          "suspicious": 1,
+          "harmless": 46,
+          "undetected": 30,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T10:58:28+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D068": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 14,
+          "suspicious": 1,
+          "harmless": 48,
+          "undetected": 29,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T20:55:44+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D069": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 22,
+          "suspicious": 1,
+          "harmless": 43,
+          "undetected": 26,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T00:13:12+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D070": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D071": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 65,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 10,
+          "confirmed-timeout": 0
+        },
+        "size": 166393,
+        "file_type": "Python Wheel package",
+        "observed": "2026-01-15T11:32:44+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D072": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 18,
+          "suspicious": 1,
+          "harmless": 48,
+          "undetected": 26,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T13:43:07+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D073": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 15,
+          "suspicious": 0,
+          "harmless": 45,
+          "undetected": 32,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T17:37:58+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D074": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 67,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 7,
+          "confirmed-timeout": 0
+        },
+        "size": 1816475,
+        "file_type": "ZIP",
+        "observed": "2026-08-16T06:27:39+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D075": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 63,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 12,
+          "confirmed-timeout": 0
+        },
+        "size": 120877,
+        "file_type": "ZIP",
+        "observed": "2024-01-30T16:07:49+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D076": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 6,
+          "suspicious": 0,
+          "harmless": 54,
+          "undetected": 33,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T00:09:09+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D077": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 18,
+          "suspicious": 1,
+          "harmless": 45,
+          "undetected": 29,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T13:46:13+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D078": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 55,
+          "undetected": 37,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T14:53:49+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Content Delivery Network"
+      }
+    },
+    "D079": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 32,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 19,
+          "timeout": 11,
+          "failure": 0,
+          "type-unsupported": 10,
+          "confirmed-timeout": 0
+        },
+        "size": 1341952,
+        "file_type": "MS Word Document",
+        "threat_label": "trojan.emooodldr/w97m",
+        "observed": "2026-11-30T21:21:47+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D080": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 62,
+          "timeout": 4,
+          "failure": 0,
+          "type-unsupported": 11,
+          "confirmed-timeout": 0
+        },
+        "size": 123908,
+        "file_type": "ZIP",
+        "observed": "2025-03-16T04:05:56+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D081": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 22,
+          "suspicious": 1,
+          "harmless": 44,
+          "undetected": 26,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T10:54:34+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D082": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 29,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 33,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 10,
+          "confirmed-timeout": 0
+        },
+        "size": 1574912,
+        "file_type": "MS Word Document",
+        "threat_label": "trojan.logan/alien",
+        "observed": "2026-12-01T11:12:02+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D083": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D084": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 4,
+          "suspicious": 0,
+          "harmless": 56,
+          "undetected": 33,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T13:04:52+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D085": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 65,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 4,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 4,
+          "confirmed-timeout": 0
+        },
+        "size": 1355264,
+        "file_type": "Win32 EXE",
+        "threat_label": "hacktool.mimikatz/hack",
+        "observed": "2026-12-16T06:38:01+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D086": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 66,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 9,
+          "confirmed-timeout": 0
+        },
+        "size": 100195,
+        "file_type": "ZIP",
+        "observed": "2026-11-15T16:17:34+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D087": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D088": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 55,
+          "undetected": 37,
+          "timeout": 0
+        },
+        "observed": "2026-05-26T13:14:03+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Content Delivery Network",
+        "observed": "2026-11-15T13:16:59+00:00"
+      }
+    },
+    "D089": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 65,
+          "timeout": 0,
+          "failure": 1,
+          "type-unsupported": 9,
+          "confirmed-timeout": 0
+        },
+        "size": 65316,
+        "file_type": "ZIP",
+        "observed": "2026-06-07T19:53:46+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D090": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 64,
+          "timeout": 1,
+          "failure": 0,
+          "type-unsupported": 9,
+          "confirmed-timeout": 0
+        },
+        "size": 74366,
+        "file_type": "ZIP",
+        "observed": "2026-11-20T14:10:03+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D091": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 34,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T17:51:44+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D092": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 63,
+          "timeout": 0,
+          "failure": 2,
+          "type-unsupported": 10,
+          "confirmed-timeout": 0
+        },
+        "size": 131182,
+        "file_type": "ZIP",
+        "observed": "2026-01-11T00:13:43+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D093": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 13,
+          "suspicious": 1,
+          "harmless": 47,
+          "undetected": 31,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T19:36:07+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D094": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 43,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 21,
+          "timeout": 0,
+          "failure": 1,
+          "type-unsupported": 8,
+          "confirmed-timeout": 0
+        },
+        "size": 1241208,
+        "file_type": "Office Open XML Document",
+        "threat_label": "trojan.macros/obfdldr",
+        "observed": "2026-12-19T04:14:55+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D095": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 13,
+          "suspicious": 1,
+          "harmless": 47,
+          "undetected": 31,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T13:18:42+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D096": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 60,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 12,
+          "confirmed-timeout": 0
+        },
+        "size": 139185,
+        "file_type": "ZIP",
+        "observed": "2022-07-09T08:42:45+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D097": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D098": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 33,
+          "timeout": 0
+        },
+        "observed": "2026-12-17T11:49:31+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D099": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 13,
+          "suspicious": 1,
+          "harmless": 47,
+          "undetected": 32,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T11:11:17+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D100": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D101": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D102": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 67,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 9,
+          "confirmed-timeout": 0
+        },
+        "size": 68634,
+        "file_type": "ZIP",
+        "observed": "2026-04-22T00:03:54+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D103": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 66,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 9,
+          "confirmed-timeout": 0
+        },
+        "size": 53011,
+        "file_type": "ZIP",
+        "observed": "2026-11-01T07:35:23+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D108": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 61,
+          "undetected": 31,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T09:07:48+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D109": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 34,
+          "timeout": 0
+        },
+        "observed": "2026-12-07T03:47:10+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D111": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 60,
+          "timeout": 4,
+          "failure": 1,
+          "type-unsupported": 8,
+          "confirmed-timeout": 0
+        },
+        "size": 69750,
+        "file_type": "ZIP",
+        "observed": "2026-12-05T00:03:47+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D114": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 62,
+          "timeout": 2,
+          "failure": 0,
+          "type-unsupported": 8,
+          "confirmed-timeout": 1
+        },
+        "size": 70668,
+        "file_type": "ZIP",
+        "observed": "2026-12-12T17:00:40+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D116": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 64,
+          "timeout": 0,
+          "failure": 1,
+          "type-unsupported": 10,
+          "confirmed-timeout": 0
+        },
+        "size": 74124,
+        "file_type": "ZIP",
+        "observed": "2026-01-12T21:00:31+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D118": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 66,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 9,
+          "confirmed-timeout": 0
+        },
+        "size": 131087,
+        "file_type": "ZIP",
+        "observed": "2026-10-12T00:20:23+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D120": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 1,
+          "suspicious": 1,
+          "harmless": 55,
+          "undetected": 35,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T07:38:49+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 88,
+        "reporters": 19,
+        "reports": 29,
+        "usage": "Content Delivery Network",
+        "observed": "2026-12-18T03:51:50+00:00"
+      }
+    },
+    "D124": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 56,
+          "undetected": 36,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T04:19:57+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Content Delivery Network"
+      }
+    },
+    "D128": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 17,
+          "suspicious": 0,
+          "harmless": 44,
+          "undetected": 31,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T17:05:28+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D129": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 11,
+          "suspicious": 1,
+          "harmless": 49,
+          "undetected": 31,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T11:48:42+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D130": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 16,
+          "suspicious": 1,
+          "harmless": 44,
+          "undetected": 31,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T10:41:48+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D131": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 34,
+          "timeout": 0
+        },
+        "observed": "2026-10-27T18:49:15+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D133": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D134": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 60,
+          "timeout": 0,
+          "failure": 2,
+          "type-unsupported": 13,
+          "confirmed-timeout": 0
+        },
+        "size": 156962,
+        "file_type": "ZIP",
+        "observed": "2023-06-21T01:35:02+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D136": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 63,
+          "timeout": 0,
+          "failure": 2,
+          "type-unsupported": 10,
+          "confirmed-timeout": 0
+        },
+        "size": 63902,
+        "file_type": "Python Wheel package",
+        "observed": "2025-09-04T14:57:59+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D139": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 11,
+          "suspicious": 1,
+          "harmless": 49,
+          "undetected": 31,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T00:09:09+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D140": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 15,
+          "suspicious": 1,
+          "harmless": 45,
+          "undetected": 31,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T18:19:26+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D142": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 61,
+          "timeout": 0,
+          "failure": 2,
+          "type-unsupported": 13,
+          "confirmed-timeout": 0
+        },
+        "size": 123799,
+        "file_type": "ZIP",
+        "observed": "2023-10-05T09:05:47+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D143": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D144": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 14,
+          "suspicious": 2,
+          "harmless": 46,
+          "undetected": 30,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T20:55:50+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D145": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T08:58:20+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D146": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D147": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 55,
+          "undetected": 37,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T19:48:36+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 38,
+        "reporters": 7,
+        "reports": 9,
+        "usage": "Content Delivery Network",
+        "observed": "2026-12-11T18:29:10+00:00"
+      }
+    },
+    "D149": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 56,
+          "undetected": 36,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T04:19:54+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Content Delivery Network"
+      }
+    },
+    "D150": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D153": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 66,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 11,
+          "confirmed-timeout": 0
+        },
+        "size": 2064542,
+        "file_type": "Python Wheel package",
+        "observed": "2024-03-13T11:42:32+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D160": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T09:55:03+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D162": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 54,
+          "undetected": 38,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T08:10:47+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Content Delivery Network"
+      }
+    },
+    "D176": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 34,
+          "timeout": 0
+        },
+        "observed": "2026-12-01T13:53:20+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D177": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T09:30:51+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D179": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 35,
+          "timeout": 0
+        },
+        "observed": "2026-12-01T13:47:18+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D181": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 92,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T07:33:40+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Data Center/Web Hosting/Transit"
+      }
+    },
+    "D182": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 92,
+          "timeout": 0
+        },
+        "observed": "2026-12-07T18:26:34+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Content Delivery Network"
+      }
+    },
+    "D183": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 92,
+          "timeout": 0
+        },
+        "observed": "2026-12-17T11:08:23+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Content Delivery Network"
+      }
+    },
+    "D184": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 92,
+          "timeout": 0
+        },
+        "observed": "2026-12-08T19:33:45+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Content Delivery Network"
+      }
+    },
+    "D185": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 1,
+          "suspicious": 1,
+          "harmless": 54,
+          "undetected": 36,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T06:34:33+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 8,
+        "reporters": 1,
+        "reports": 2,
+        "usage": "Content Delivery Network",
+        "observed": "2026-11-25T02:23:05+00:00"
+      }
+    },
+    "D187": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 92,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T08:10:47+00:00"
+      },
+      "AbuseIPDB": {
+        "abuse_score": 0,
+        "reporters": 0,
+        "reports": 0,
+        "usage": "Content Delivery Network"
+      }
+    },
+    "D194": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D200": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T20:37:36+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D204": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 59,
+          "undetected": 34,
+          "timeout": 0
+        },
+        "observed": "2026-12-15T00:02:03+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D217": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T12:28:24+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D220": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 42,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 20,
+          "timeout": 0,
+          "failure": 1,
+          "type-unsupported": 10,
+          "confirmed-timeout": 0
+        },
+        "size": 1871872,
+        "file_type": "MS Word Document",
+        "threat_label": "trojan.emooodldr/w97m",
+        "observed": "2026-12-15T06:25:40+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D224": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 1,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 34,
+          "timeout": 0
+        },
+        "observed": "2026-12-17T01:55:21+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D236": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T08:38:40+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D237": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T16:02:16+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D239": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 45,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 24,
+          "timeout": 0,
+          "failure": 0,
+          "type-unsupported": 4,
+          "confirmed-timeout": 0
+        },
+        "size": 573440,
+        "file_type": "Win32 DLL",
+        "threat_label": "trojan.mimikatz/misc",
+        "observed": "2026-12-18T19:22:41+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D240": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D241": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 62,
+          "undetected": 30,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T01:37:34+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D242": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 57,
+          "undetected": 36,
+          "timeout": 0
+        },
+        "observed": "2026-10-13T21:17:06+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D243": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T22:50:01+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D244": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D245": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 33,
+          "timeout": 0
+        },
+        "observed": "2026-12-07T00:27:49+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D246": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 33,
+          "timeout": 0
+        },
+        "observed": "2026-12-04T16:48:19+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D247": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 36,
+          "suspicious": 0,
+          "harmless": 0,
+          "undetected": 31,
+          "timeout": 2,
+          "failure": 0,
+          "type-unsupported": 4,
+          "confirmed-timeout": 0
+        },
+        "size": 1602560,
+        "file_type": "Win32 EXE",
+        "threat_label": "trojan.opsagent/misc",
+        "observed": "2026-12-18T19:22:41+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D248": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D249": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "timeout": 0
+        },
+        "observed": "2026-12-19T09:30:51+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D250": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 58,
+          "undetected": 35,
+          "timeout": 0
+        },
+        "observed": "2026-12-13T12:46:11+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D251": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 61,
+          "undetected": 31,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T22:45:56+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D252": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 61,
+          "undetected": 32,
+          "timeout": 0
+        },
+        "observed": "2026-12-16T22:39:01+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D255": {
+      "VirusTotal": {},
+      "ThreatFox": {}
+    },
+    "D256": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 33,
+          "timeout": 0
+        },
+        "observed": "2026-12-17T18:59:29+00:00"
+      },
+      "ThreatFox": {}
+    },
+    "D257": {
+      "VirusTotal": {
+        "stats": {
+          "malicious": 0,
+          "suspicious": 0,
+          "harmless": 60,
+          "undetected": 32,
+          "timeout": 0
+        },
+        "observed": "2026-12-18T23:41:47+00:00"
+      },
+      "ThreatFox": {}
+    }
+  }
+}
