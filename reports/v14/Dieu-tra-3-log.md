@@ -72,6 +72,6 @@ Giữ mức cao để xác minh. Chỉ kết luận có truy cập nhạy cảm 
 
 ## Kết luận và giới hạn
 
-Đối chiếu lịch thay đổi và chủ thể của phiên trước khi đóng hồ sơ. Nếu hoạt động vượt phạm vi được phê duyệt, chuyển nhóm điều tra kèm log tập trung, lịch sử tiến trình và mốc thời gian. Ánh xạ ATT&CK được giữ theo quy tắc Project 1.
+Đối chiếu lịch thay đổi và chủ thể của phiên trước khi đóng hồ sơ. Nếu hoạt động vượt phạm vi được phê duyệt, chuyển nhóm điều tra kèm log tập trung, lịch sử tiến trình và mốc thời gian. Ánh xạ ATT&CK được giữ theo quy tắc của dự án windows-threat-hunting.
 
-Nguồn đối chiếu gồm `portfolio-release-demo/events.json` của Project 1, `reports/project1.enriched_alerts.json` và `reports/v14/evidence.json`. Bản trích đã bỏ tên người dùng, máy và nội dung thô.
+Nguồn đối chiếu gồm `portfolio-release-demo/events.json` của dự án windows-threat-hunting, `reports/project1.enriched_alerts.json` và `reports/v14/evidence.json`. Bản trích đã bỏ tên người dùng, máy và nội dung thô.
