@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from src import engine
 from src.analysis14 import PUB, dataset, interpret
+from src.eval12 import measures
 from src.investigate14 import GUIDE, logs
 
 
@@ -45,7 +46,10 @@ def verify():
             assert not app.exception and not app.error
             return "\n".join(x.value for x in app.markdown)
 
-        rows = dataset()["rows"]
+        data = dataset()
+        rows = data["rows"]
+        assert len(rows) == len({row["fingerprint"] for row in rows}) == 150
+        assert data["stats"] == measures(rows)
         for r in rows:
             app.session_state["jump14"] = r["id"]
             body = render(5)

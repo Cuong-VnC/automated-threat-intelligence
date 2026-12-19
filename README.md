@@ -93,16 +93,16 @@ The app preserves the original severity and evidence IDs. A score of 75 or highe
 
 Copy `.env.example` to `.env` locally. Fill in the required provider keys and set `INTERNAL_DOMAINS` to private suffixes. Restart the dashboard. In **Nguồn tra cứu**, refresh the local lists if needed. In **Nhập dữ liệu**, enable **Tra cứu qua API** to inspect the planned recipients before approving a lookup. Local matches are skipped when local-first mode is enabled.
 
-Read the terms for [VirusTotal](https://docs.virustotal.com/reference/public-vs-premium-api), [AbuseIPDB](https://docs.abuseipdb.com/api/v2), and [ThreatFox](https://threatfox.abuse.ch/api/). Use only public indicators you are authorized to share. The application queries reputation services without visiting the submitted URLs or uploading files. See [data handling](SECURITY.md).
+Read the terms for [VirusTotal](https://docs.virustotal.com/reference/public-vs-premium-api), [AbuseIPDB](https://docs.abuseipdb.com/api/v2), and [ThreatFox](https://threatfox.abuse.ch/api/). Use only public indicators you are authorized to share. The application queries reputation services without visiting the submitted URLs or uploading files. See [data handling](docs/SECURITY.md).
 
 ## Verification
 
 Run the following from the project root with the virtual environment activated.
 
 ```bash
-python -m pytest -q
 python scripts/verify14.py
 python scripts/verify12.py
+python scripts/validate.py
 ```
 
 The UI replay checks 150 profiles, five studies and three event views with network requests blocked. To repeat the browser test on Windows with Microsoft Edge installed, run the following commands.
@@ -116,6 +116,6 @@ python scripts/smoke.py
 
 ## Data and attribution
 
-The repository includes selected fields from public reputation results and sample alerts. The original 150 network and file indicator values, raw event collection, SQLite history and credentials are excluded from the evaluation snapshot. The separate [M-002 example](reports/v13/M-002.html) includes public file hashes. Download HTML files to view them locally, including the [offline gallery](Giao-dien-Project-2.html).
+The repository includes selected fields from public reputation results and sample alerts. The original 150 network and file indicator values, raw event collection, SQLite history and credentials are excluded from the evaluation snapshot. The separate [M-002 example](reports/v13/M-002.html) includes public file hashes. Download the HTML reports to view them locally.
 
 [Project 1 attribution](docs/Project1-NOTICE.txt) and [license text](docs/Project1-LICENSE.txt) accompany the upstream material. External feeds and services retain their own terms.

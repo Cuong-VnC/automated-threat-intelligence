@@ -22,7 +22,7 @@ ORDER = ["sha256", "md5", "domain", "url", "ipv4"]
 def batches():
     if not (RAW / "frozen.json").is_file():
         raise SystemExit(
-            "Private reference corpus absent. To check the public snapshot run python -m pytest -q tests/test_release.py"
+            "Private reference corpus absent. To check the public snapshot run python scripts/verify14.py"
         )
     raw = (RAW / "frozen.json").read_bytes()
     if hashlib.sha256(raw).hexdigest() != PIN:

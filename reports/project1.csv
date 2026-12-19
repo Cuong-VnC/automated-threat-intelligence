@@ -1,7 +1,0 @@
-﻿"mode","alert_id","level","priority","alert_score","state","kind","indicator","handling","reason","ioc_score","sources"
-"fixture","al-f0ee9aefe459a39c6cf32bdb","high","high","","no_ioc","","","","","",""
-"fixture","al-f3d99c19e408807f5db142c6","medium","medium","","restricted","domain","schemas[.]microsoft[.]com","restricted","xml_context","",""
-"fixture","al-f3d99c19e408807f5db142c6","medium","medium","","restricted","url","hxxp://schemas[.]microsoft[.]com/windows/2004/02/mit/task","restricted","xml_context","",""
-"fixture","al-ed98366f6b6faf9fcaebd0b0","medium","medium","","no_ioc","","","","","",""
-"fixture","al-c95f3bd4369201c0e1f8863c","high","high","","restricted","ipv4","[đã ẩn]","restricted","non_public","",""
-"fixture","al-06b1b21beb8d8614c39f1ee2","medium","medium","","no_ioc","","","","","",""

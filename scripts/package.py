@@ -80,21 +80,18 @@ for i, (name, title, caption) in enumerate(screens, 1):
         (root / "screenshots" / f"{name}.png").read_bytes()
     ).decode()
     doc += f'<section id="s{i}"><h2>{i:02}　{title}</h2><p>{html.escape(caption)}</p><img alt="{title}" src="data:image/png;base64,{data}"></section>'
-(root / "Giao-dien-Project-2.html").write_text(doc + "</html>", encoding="utf8")
+(root / "local").mkdir(exist_ok=True)
+(root / "local/Giao-dien-Project-2.html").write_text(doc + "</html>", encoding="utf8")
 files = [
     ".env.example",
     ".gitignore",
     ".gitattributes",
     ".github/workflows/tests.yml",
-    "SECURITY.md",
     ".streamlit/config.toml",
     "app.py",
-    "pytest.ini",
     "requirements.txt",
     "requirements-dev.txt",
     "README.md",
-    "Project-2-De-xuat-duyet.md",
-    "Giao-dien-Project-2.html",
 ]
 for glob in [
     "assets/*.css",
@@ -104,36 +101,18 @@ for glob in [
     "scripts/*.py",
     "scripts/*.ps1",
     "src/*.py",
-    "tests/*.py",
     "screenshots/v14-*.png",
 ]:
     files.extend(p.relative_to(root).as_posix() for p in root.glob(glob))
-files.extend(
-    "reports/" + n
-    for n in [
-        "enriched_alerts.json",
-        "ioc30.csv",
-        "project1.enriched_alerts.json",
-        "project1.csv",
-        "validation.md",
-        "QA.md",
-    ]
-)
-for name in ["scores.csv", "enriched.json", "audit.json", "index.html"]:
-    files.append("reports/online30/" + name)
+files.extend(["reports/project1.enriched_alerts.json", "reports/validation.md"])
 for name in ["results.json", "results.csv", "hybrid.csv", "hybrid.json", "index.html"]:
     files.append("reports/v12/" + name)
-files.extend(["reports/v13/M-002.html", "reports/v13/checks.json"])
+files.append("reports/v13/M-002.html")
 files.extend(
     "reports/v14/" + f
     for f in ("Nghien-cuu-IOC.md", "Dieu-tra-3-log.md", "evidence.json")
 )
 files.extend("reports/v13/online150." + ext for ext in ("json", "csv", "html"))
-files = [
-    n
-    for n in files
-    if n not in {"scripts/ui_check.py", "scripts/ui_online.py", "scripts/ui12.py"}
-]
 assert len(files) == len(set(files))
 from dotenv import dotenv_values
 
@@ -168,9 +147,11 @@ with ZipFile(target) as z:
     )
     assert (
         json.loads(
-            z.read("automated-threat-intelligence/reports/enriched_alerts.json")
+            z.read(
+                "automated-threat-intelligence/reports/project1.enriched_alerts.json"
+            )
         )["count"]
-        == 30
+        == 5
     )
     assert (
         len(

@@ -1,6 +1,6 @@
 # Thiết kế SQLite và hợp đồng dữ liệu
 
-[Hồ sơ duyệt](../Project-2-De-xuat-duyet.md)  /  [Kiến trúc](01-Kien-truc.md)
+[Phân tích v1.4](v14.md)  /  [Kiến trúc](01-Kien-truc.md)
 
 Tài liệu này mô tả mô hình logic ban đầu. [Lược đồ SQLite đang sử dụng](../config/schema.sql) cho phép truy vết kết luận của chuyên viên tới cảnh báo, chỉ dấu và bằng chứng theo thời điểm.
 

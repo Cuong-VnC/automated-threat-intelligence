@@ -22,8 +22,8 @@ def deny(*args, **kwargs):
 def run():
     socket.socket.connect = deny
     socket.getaddrinfo = deny
-    out = ROOT / "reports"
-    out.mkdir(exist_ok=True)
+    out = ROOT / "local/validation"
+    out.mkdir(parents=True, exist_ok=True)
     parent = ROOT.parent / "windows-threat-hunting" / "reports" / "runs"
     release = parent / "portfolio-release-demo" / "alerts.json"
     files = [release if release.exists() else SAMPLES / "alerts.json"]

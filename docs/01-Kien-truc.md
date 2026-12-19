@@ -1,6 +1,6 @@
 # Kiến trúc xử lý cảnh báo và tra cứu IOC
 
-[Hồ sơ duyệt](../Project-2-De-xuat-duyet.md)  /  [Dữ liệu và SQLite](02-Du-lieu.md)
+[Phân tích v1.4](v14.md)  /  [Dữ liệu và SQLite](02-Du-lieu.md)
 
 Tài liệu mô tả kiến trúc ban đầu và các quy tắc tra cứu. Xem [phạm vi v1.4](v14.md) và [kết quả tra cứu v1.3](v13.md) để đối chiếu với triển khai.
 
@@ -66,7 +66,7 @@ Tệp Project 1 phải theo schema 1.0. Chỉ lấy ứng viên từ trường i
 
 Ứng dụng hiển thị các IOC dự kiến gửi và nguồn nhận để người dùng kiểm tra trước khi xác nhận. Mỗi lần tra cứu chỉ đọc báo cáo sẵn có. Ứng dụng không gửi mẫu, không yêu cầu quét lại và không truy cập địa chỉ trong IOC.
 
-Kết quả được kiểm tra trước khi ghi vào SQLite. Khóa truy cập nằm trong cấu hình cục bộ. Xem [quy tắc bảo vệ dữ liệu](../SECURITY.md) trước khi bật chế độ trực tuyến.
+Kết quả được kiểm tra trước khi ghi vào SQLite. Khóa truy cập nằm trong cấu hình cục bộ. Xem [quy tắc bảo vệ dữ liệu](SECURITY.md) trước khi bật chế độ trực tuyến.
 
 ## 4. Trạng thái, cache và phục hồi
 
