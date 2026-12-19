@@ -1,6 +1,6 @@
 # Điều tra 3 sự kiện Windows trên cùng máy
 
-Dấu Vết v1.4 · Project 1 · 12/01/2026 · Giờ UTC
+Dấu Vết v1.4 · windows-threat-hunting · 12/01/2026 · Giờ UTC
 
 ## Nhận định ban đầu
 
