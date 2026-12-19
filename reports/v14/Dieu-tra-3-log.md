@@ -4,7 +4,7 @@ Dấu Vết v1.4 · Project 1 · 12/01/2026 · Giờ UTC
 
 ## Nhận định ban đầu
 
-Đây là dữ liệu huấn luyện của Project 1. Các sự kiện đã chọn xuất hiện trong 4 giây, cùng máy, cùng SID và cùng mã phiên đăng nhập. Mối liên hệ về thời gian đủ để rà soát chung. Dữ liệu chưa xác nhận chuỗi tấn công hay thiệt hại.
+Đây là dữ liệu huấn luyện của dự án windows-threat-hunting. Các sự kiện đã chọn xuất hiện trong 4 giây, cùng máy, cùng SID và cùng mã phiên đăng nhập. Mối liên hệ về thời gian đủ để rà soát chung. Dữ liệu chưa xác nhận chuỗi tấn công hay thiệt hại.
 
 Giữ mức ưu tiên của quy tắc gốc. Không có IOC đủ điều kiện tra cứu bên ngoài trong các log đã chọn. Phân tích dựa trên sự kiện Windows và mã bằng chứng.
 
